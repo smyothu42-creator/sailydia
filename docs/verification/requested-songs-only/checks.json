@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "build": "passed",
+  "tests": {
+    "passed": 34,
+    "failed": 0
+  },
+  "browser": "in-app browser, live app at http://127.0.0.1:5173",
+  "checks": {
+    "choices": [
+      "Just the Two of Us",
+      "Perfect"
+    ],
+    "perfectSelectionUpdatesTitleAndYouTubeLink": true,
+    "audioElements": 0,
+    "localMelodyAndIntroMusicControls": 0,
+    "errorVisibleInCollapsedAndExpandedControls": true,
+    "renderedPlayerInspected": true,
+    "realYouTubePlayback": "Both embeds reported video unavailable; successful streaming and sound output remain unverified"
+  },
+  "latestFix": {
+    "cause": "Original videos returned YouTube error 150 (embedding restricted).",
+    "iframe": "Created explicit iframe with allow autoplay/encrypted-media and strict-origin-when-cross-origin referrer policy before navigation.",
+    "sources": {
+      "Just the Two of Us": "v8oqbWrP1QY — RHINO official lyric video",
+      "Perfect": "XkXgj9XKg6M — Lyrics Official lyric upload (not the artist official upload)"
+    },
+    "realPlayback": {
+      "Just the Two of Us": {
+        "paused": false,
+        "muted": false,
+        "timeSamples": [
+          0.080843,
+          6.999519
+        ]
+      },
+      "Perfect": {
+        "paused": false,
+        "muted": false,
+        "timeSamples": [
+          5.919506,
+          25.041856
+        ]
+      }
+    },
+    "pauseResume": "Real YouTube events changed playing → paused → playing using collapsed app controls.",
+    "collapse": "Perfect continued to 25 seconds across collapse/reopen.",
+    "speakerOutput": "Not independently recorded or listened to; real decoded unmuted media playback verified, no simulated events."
+  }
+}

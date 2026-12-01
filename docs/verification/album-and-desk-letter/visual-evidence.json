@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Album and desk-letter pass: the book is a four-year photo album with a letters index at the end, and the anniversary letter is a sealed envelope on the room desk that opens in place as a small cloth-bound book whose cover swings open like the album's, instead of a large modal.",
+  "date": "2026-12-01",
+  "environment": {
+    "app": "Vite dev server on 127.0.0.1:5181",
+    "browser": "Headless Google Chrome driven over CDP; desktop 1440x900 scale 1, laptop 1024x768 scale 1 and phone 390x844 scale 2 with mobile emulation"
+  },
+  "checks": [
+    {
+      "id": "tests",
+      "observed": "npm test: 34 tests pass.",
+      "artifact": null
+    },
+    {
+      "id": "build",
+      "observed": "npm run build succeeds; Vite still reports the >500 kB Three.js chunk warning.",
+      "artifact": null
+    },
+    {
+      "id": "album-year-spread",
+      "observed": "The year spread shows the hero photograph with a dated letter excerpt on the left page and, on the right page, five unframed prints in a three-row grid (1.35fr / 1.35fr / 0.7fr) that fills the page height. Measured 1440x900 prints: 201x124 captioned, 222x191, 217x143 captioned, 241x221, 417x128; both pages report scrollHeight 719 = clientHeight 719 with no horizontal overflow. Captions are one tappable block with the month date, a two-line excerpt and an underlined source line.",
+      "artifact": "album-year1-desktop.jpg"
+    },
+    {
+      "id": "album-year2",
+      "observed": "The year-2 spread uses the same layout with different supplied photos and excerpts; all five prints and both captions sit inside the page with no clipping.",
+      "artifact": "album-year2-desktop.jpg"
+    },
+    {
+      "id": "album-caption-tap",
+      "observed": "Activating a compact print caption (205x61 target, aria-label names the letter and side) opens the full letter reader at that month; the dialog title read 'မောင် ဆီက စာ' with no runtime exceptions.",
+      "artifact": null
+    },
+    {
+      "id": "letters-index",
+      "observed": "The letters index at the end of the book lists every supplied letter by year and month, and its desk note says the anniversary letter waits in the envelope on the desk.",
+      "artifact": "album-letters-index-desktop.png"
+    },
+    {
+      "id": "album-phone",
+      "observed": "At 390x844 the year spread splits into two single pages. Page A shows the hero, its caption and the year album link (scrollHeight 546 = clientHeight 546). Turning forward shows page B with all five prints (105x77, 105x77, 112x98, 112x87, 120x99) and both two-line captions inside the page; no horizontal overflow and no console errors.",
+      "artifact": "album-year1-phone-390x844.jpg"
+    },
+    {
+      "id": "album-phone-prints",
+      "observed": "On the phone prints page the fifth print stays in the left column so the 3D pressed-flower keepsake sits on blank paper instead of covering a photograph.",
+      "artifact": "album-year1-prints-phone-390x844.jpg"
+    },
+    {
+      "id": "album-laptop",
+      "observed": "At 1024x768 all five prints are visible with no clipping (134x64, 147x131, 142x72, 157x147, 279x83); compact captions clamp to two lines and both pages report scrollHeight 524 = clientHeight 524.",
+      "artifact": "album-year1-laptop-1024x768.jpg"
+    },
+    {
+      "id": "desk-envelope",
+      "observed": "The room desk holds a sealed kraft envelope with a wax heart seal; its tap target opens the anniversary letter overlay in phase 'sealed' with no modal frame.",
+      "artifact": "room-desk-envelope-desktop.png"
+    },
+    {
+      "id": "sealed-overlay",
+      "observed": "The overlay opens on the warm watercolor desk with one sealed envelope centered low in the frame, a heart seal and the line 'နှိပ်ပြီး ဖွင့်ပါ'.",
+      "artifact": "envelope-sealed-desktop.jpg"
+    },
+    {
+      "id": "book-closed",
+      "observed": "After the flap turns away, a closed cloth-bound book rises into the frame: burgundy cover matching the album, gold inner frame, serif recipient line, heart ornament, a spine strip and the striped page block showing on the right and bottom edges. Measured 430x640 at 1440x900 and 354x640 at 390x844.",
+      "artifact": "envelope-book-closed-desktop.jpg"
+    },
+    {
+      "id": "cover-swing",
+      "observed": "When reading begins the cover pivots from its left spine edge with perspective, so the cover foreshortens into a trapezoid over the page and both its thickness shadow and the page block stay visible; the sheet itself shifts half a page so the open spread is centered.",
+      "artifact": "envelope-cover-swing-desktop.jpg"
+    },
+    {
+      "id": "reading-spread",
+      "observed": "Settled desktop state is a two-page spread (left inside cover with a watercolor sprig and a short note, right letter page with draft label, title, date, body and signature). The gutter is a soft shadow with no crease band across the text, and the page scrolls internally (scrollHeight 1644 vs clientHeight 640).",
+      "artifact": "envelope-reading-spread-desktop.jpg"
+    },
+    {
+      "id": "gutter-detail",
+      "observed": "A 2x clipped capture of the spine shows the inside cover overlapping 3px under the letter page, giving a continuous crease with the page block visible only outside the book.",
+      "artifact": "envelope-gutter-zoom.png"
+    },
+    {
+      "id": "laptop",
+      "observed": "At 1024x768 the spread renders 860x600 (430x600 per page) with the same inside cover and letter page and no horizontal overflow.",
+      "artifact": "envelope-reading-spread-laptop-1024x768.jpg"
+    },
+    {
+      "id": "envelope-phone",
+      "observed": "At 390x844 the closed book fills 354x640 with the page block intact; the cover swings to -104deg so it hides edge-on instead of extending off-screen, and the settled single page (354x640) shows the letter with no horizontal overflow.",
+      "artifact": "envelope-reading-phone-390x844.jpg"
+    },
+    {
+      "id": "keyboard",
+      "observed": "Tab order is back, A-, A+, the sheet, then the scrolling page, and wraps back; Shift+Tab moves backwards. A+ sets the body to 21px and stores little-world:reader-size:v1=21. ArrowDown with focus on the page scrolls by 40px. Escape closes the overlay and restores body overflow.",
+      "artifact": null
+    },
+    {
+      "id": "reduced-motion",
+      "observed": "With prefers-reduced-motion the overlay opens directly in the reading phase, the cover is display:none, the inside cover and content are fully visible, and closing is immediate.",
+      "artifact": "envelope-reduced-motion-desktop.jpg"
+    },
+    {
+      "id": "runtime",
+      "observed": "No runtime exceptions or console errors while opening, swinging, resizing text, scrolling and closing at all three viewport sizes.",
+      "artifact": null
+    }
+  ],
+  "limitations": [
+    "Screenshots are stills; the swing was checked with timed captures and by freezing the running CSS transitions at fixed times, not by watching the animation in a browser.",
+    "Touch input was emulated over CDP and the flow was not exercised on a physical phone.",
+    "Frozen mid-animation frames may differ by a frame from a real session.",
+    "Album phone evidence shows page A and the turned-to prints page B separately, because phones render one page at a time by design.",
+    "Compact print captions clamp to two lines so the five prints keep usable size; the full excerpt remains in the letter reader.",
+    "Album flow was driven by page-control clicks at the three viewports; the year spread was not re-checked with physical swipe gestures."
+    "The two-page spread only applies above 700px width; phones keep one page by design."
+  ]
+}

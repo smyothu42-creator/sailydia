@@ -1,0 +1,140 @@
+{
+  "sourceProject": "/Users/saimyothu/Downloads/forge",
+  "copiedOn": "2026-11-29",
+  "method": "Complete local copies with symlinks dereferenced; file hashes verified against source. Upstream lock copied unchanged; additional local skills recorded here.",
+  "skills": [
+    {
+      "name": "api-design-principles",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/api-design-principles",
+      "resolvedSource": "/Users/saimyothu/Downloads/agents-main/plugins/backend-development/skills/api-design-principles",
+      "verifiedFiles": 6
+    },
+    {
+      "name": "assumption-mapping",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/assumption-mapping",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/assumption-mapping",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "customer-journey-map",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/customer-journey-map",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/customer-journey-map",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "customer-journey-mapping-workshop",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/customer-journey-mapping-workshop",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/customer-journey-mapping-workshop",
+      "verifiedFiles": 1
+    },
+    {
+      "name": "discovery-habits-advisor",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/discovery-habits-advisor",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/discovery-habits-advisor",
+      "verifiedFiles": 1
+    },
+    {
+      "name": "discovery-interview-prep",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/discovery-interview-prep",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/discovery-interview-prep",
+      "verifiedFiles": 1
+    },
+    {
+      "name": "discovery-process",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/discovery-process",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/discovery-process",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "frontend-design",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/frontend-design",
+      "resolvedSource": "/Users/saimyothu/Downloads/skills-main/skills/frontend-design",
+      "verifiedFiles": 2
+    },
+    {
+      "name": "opportunity-solution-tree",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/opportunity-solution-tree",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/opportunity-solution-tree",
+      "verifiedFiles": 3
+    },
+    {
+      "name": "problem-framing-canvas",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/problem-framing-canvas",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/problem-framing-canvas",
+      "verifiedFiles": 3
+    },
+    {
+      "name": "problem-statement",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/problem-statement",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/problem-statement",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "research",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/research",
+      "resolvedSource": "/Users/saimyothu/Downloads/forge/.agents/skills/research",
+      "verifiedFiles": 2
+    },
+    {
+      "name": "research-synthesis",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/research-synthesis",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/research-synthesis",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "security-best-practices",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/security-best-practices",
+      "resolvedSource": "/Users/saimyothu/Downloads/skills-main 2/skills/.curated/security-best-practices",
+      "verifiedFiles": 13
+    },
+    {
+      "name": "survey-design-advisor",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/survey-design-advisor",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/survey-design-advisor",
+      "verifiedFiles": 1
+    },
+    {
+      "name": "threejs-3d-generator",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/threejs-3d-generator",
+      "resolvedSource": "/Users/saimyothu/Downloads/forge/.agents/skills/threejs-3d-generator",
+      "verifiedFiles": 6
+    },
+    {
+      "name": "ui-taste",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/ui-taste",
+      "resolvedSource": "/Users/saimyothu/Downloads/forge/.agents/skills/ui-taste",
+      "verifiedFiles": 26
+    },
+    {
+      "name": "usage-data-investigation",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/usage-data-investigation",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/usage-data-investigation",
+      "verifiedFiles": 4
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/vercel-react-best-practices",
+      "resolvedSource": "/Users/saimyothu/Downloads/agent-skills-main/skills/react-best-practices",
+      "verifiedFiles": 76
+    },
+    {
+      "name": "workshop-facilitation",
+      "source": "/Users/saimyothu/Downloads/forge/.agents/skills/workshop-facilitation",
+      "resolvedSource": "/Users/saimyothu/Downloads/Product-Manager-Skills-main/skills/workshop-facilitation",
+      "verifiedFiles": 2
+    },
+    {
+      "name": "competitors",
+      "source": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors",
+      "installedOn": "2026-11-29",
+      "method": "skill-installer GitHub download; project-local installation",
+      "installedFiles": 4,
+      "sha256": {
+        "SKILL.md": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
+        "evals/evals.json": "da6c92781fdd077dbac1ea9c35cd1fb4f0ec542075ee00966c058d3287a2d2e7",
+        "references/content-architecture.md": "893b0bf30a630753bff02345029a96959ac359a5221467132d553d8e09a2d433",
+        "references/templates.md": "138f4367a45fc9cc775f9fd67324f8a6f1e1f5c3c1a90bd952db4731f080844f"
+      }
+    }
+  ]
+}

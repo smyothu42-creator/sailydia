@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Scratch directly on the physical bookshelf card, retain full letter within heart after reveal",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../../../src/ScratchCard.jsx",
+      "sha256": "7db4ceb2bc8af25d92ba22b3bde093116803f044c2578b6c4c00a8728d6606ff"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "415965f4a002937b94b8ef1aae0545cdbaf23ee91f58459472f16ebf9e037565"
+    },
+    {
+      "path": "../../../src/book-room.js",
+      "sha256": "d646a339124a82dcec38023488f1b167688670ea590945cb6199ed3570c347ff"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "e994a225df49c39731ff90c97b5b0d10cda3a732cf7a1cacbb68a8288f0215d9"
+    },
+    {
+      "path": "../../../src/book-projection.js",
+      "sha256": "2dec1c1181fafb250319ce8a731c5ce50a00449c0c0934f8d649d1dce3fae72a"
+    },
+    {
+      "path": "../../../src/scratch-geometry.js",
+      "sha256": "c8135e3205a9ee2c97467c23ce7f758b6635d83a107feda7d06f746f4fa15711"
+    },
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "21cded47fd863f5195bd8d7ac39039463d4b01fe34b61f1d48948867690aa916"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "shelf-covered",
+      "kind": "visual"
+    },
+    {
+      "id": "scratch-reveal",
+      "kind": "interaction"
+    },
+    {
+      "id": "narrow-heart",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "shelf-covered",
+      "status": "pass",
+      "state": "desktop-covered.png",
+      "observed": "Physical bookshelf card with a graphite heart; no dialog or book-page scratch surface.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser, local Vite, mouse input",
+        "width": 1422,
+        "height": 800
+      },
+      "artifacts": [
+        {
+          "path": "desktop-covered.png",
+          "sha256": "89ea60f564072f8df6e953b55bce676921315176884b7ffbdcfcb8cd8e2c9de1",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "scratch-reveal",
+      "status": "pass",
+      "state": "desktop-revealed.png",
+      "observed": "Native mouse stripes erase the heart coating and reveal the full draft within the pink heart. All five draft bodies report complete; return to room and reopen retains reveal.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser, local Vite, mouse input",
+        "width": 1422,
+        "height": 800
+      },
+      "artifacts": [
+        {
+          "path": "desktop-revealed.png",
+          "sha256": "02a9bd5b101db7fe3363c5725a3df6ddec69de71b5439f2f176d944ca5271730",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Click physical card on shelf",
+        "Drag horizontal strokes across heart until reveal",
+        "Close to room and click card again",
+        "Select each of five topics and inspect complete-letter attribute"
+      ]
+    },
+    {
+      "id": "narrow-heart",
+      "status": "pass",
+      "state": "mobile-revealed.png",
+      "observed": "Full letter remains within the heart at narrow viewport; card reset and mouse scratching also verified at this size.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser, local Vite, mouse input",
+        "width": 433,
+        "height": 938
+      },
+      "artifacts": [
+        {
+          "path": "mobile-revealed.png",
+          "sha256": "c271f6149bb458cb9508fc9673ca9d21e1e6eb563f4a82053f554277872e7a6a",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Set requested viewport override 390 by 844; browser reports CSS viewport 433 by 938",
+        "Reveal letter",
+        "Reset coating and drag across heart",
+        "Reset viewport override"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "Physical touch, screen-reader speech, and OS reduced-motion emulation were not exercised.",
+    "Reveal persistence verified within the mounted app session; reload starts covered."
+  ],
+  "validation": [
+    "25 automated tests passed",
+    "Production build passed; existing large Three.js chunk advisory",
+    "Browser console returned no errors"
+  ]
+}

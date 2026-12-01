@@ -1,0 +1,226 @@
+[
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357752.jpg",
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357753.jpg"
+    ],
+    "monthNumber": 47,
+    "side": "A",
+    "text": "Happy 3yr 11 months anniversary ပါ\nချစ်သူလေးရေ အများကြီးချစ်တယ်နော်\nနောက်လဲချစ်ချစ်ခင်ခင်နဲ့သွားကြမယ်😘",
+    "partial": false,
+    "uncertainty": ""
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357752.jpg",
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357753.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.11 Anniversary ပါမောင်\nရန်မဖြစ်ပဲချစ်\"ခင်\"နေသွားကြမယ်နော်\nစိတ်ရှည်ပြီးဂရုစိုက်ပေးဦး😒အများကြီး\nချစ်တယ်🤎💌",
+    "partial": false,
+    "uncertainty": "Heading is shorthand 3.11; adjacent outgoing message explicitly says 3yr 11 months, but no year/month units in this message."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357754.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.10 Anniversary ပါမောင်\nအများကြီးများကြီးချစ်တယ်နော်🫶😘",
+    "partial": false,
+    "uncertainty": "Shorthand 3.10; adjacent outgoing heading explicitly says 3yrs 10 months."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357754.jpg"
+    ],
+    "monthNumber": 46,
+    "side": "A",
+    "text": "Happy 3yrs 10 months anniversary ပါ\nLydia လေးရေ မောင်လဲအများကြီးအများ\nကြီးချစ်တယ်နော် 🤎😘😘",
+    "partial": false,
+    "uncertainty": ""
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357755.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.9 Anniversary ပါမောင်\nအလုပ်လုပ်တာလည်းလုပ်ပေါ့နော်\nကျန်းမာရေးလည်းသေချာဂရုစိုက်ပါ Lydia\nကိုလည်းဒီထက်ပိုချစ်ပေးပါ😁 အများကြီး\nချစ်တယ်နော်🫶😘",
+    "partial": false,
+    "uncertainty": "Heading says 3.9 without explicit year/month units."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357755.jpg"
+    ],
+    "monthNumber": null,
+    "side": "A",
+    "text": "Happy 3.9 month anniversary ပါ စကား\nတွေ့အများကြီးမပြောတော့ဘူး အများကြီးပဲ\nချစ်လိုက်တော့မယ် အာဘွား အများးကြီးချစ်\nတယ် 🤎😘",
+    "partial": false,
+    "uncertainty": "Heading literally says 3.9 month, so no reliable integer month mapping. The word before အများကြီး is visually တွေ့; retain source wording pending review."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357756.jpg"
+    ],
+    "monthNumber": 44,
+    "side": "A",
+    "text": "Happy 3yrs 8months anniversary ပါ\nချစ်သူရေ အများကြီးအများကြီးချစ်တယ်\nနော် ကျန်းမာရေးလဲပိုပြီးဂရုစိုက်ပါ မောင်နဲ့လဲ\nတူတူ ပျော်ပျော်ရွှင်ရွှင် ဆက်ပြီး ချစ်သွားကြ\nမယ်နော် 😘😘",
+    "partial": false,
+    "uncertainty": ""
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357756.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.8 Anniversary ပါမောင်\nဘာမှထွေ\"ထူး\"ပြောစရာမရှိလို့မပြောတော့\nဘူးနော်😁ကျန်းမာရေးဂရုစိုက်ပြီး Lydia နဲ့အ\nမြဲတူတူနှစ်ကြာကြီးရှိကြမယ်နော် အများကြီး\nချစ်တယ်🤎😘😘",
+    "partial": false,
+    "uncertainty": "Shorthand 3.8; adjacent outgoing heading explicitly says 3yrs 8months."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357757.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.6 Anniversary ပါမောင်\nအများကြီးချစ်တယ်နော်",
+    "partial": false,
+    "uncertainty": "Heading uses 3.6 shorthand; no explicit months."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357757.jpg"
+    ],
+    "monthNumber": null,
+    "side": "A",
+    "text": "Happy 3.6 years Anniversary ပါ\nချစ်သူလေးရေ ကျန်းမာရေး ပိုပြီးဂရုစိုက်ပါ\nမောင်လဲအများကြီးအများကြီးချစ်တယ်နော်",
+    "partial": false,
+    "uncertainty": "Heading literally says 3.6 years, not 3 years 6 months; monthNumber left unknown."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357758.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.5 Anniversary ပါမောင်\nပြောစကားနားထောင်ပါ😉\nအများကြီးချစ်တယ်နော်",
+    "partial": false,
+    "uncertainty": "Shorthand 3.5 without explicit year/month units."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357758.jpg"
+    ],
+    "monthNumber": null,
+    "side": "A",
+    "text": "Happy 3.5 year Anniversary ပါချစ်သူရေ\nပြောစကားနားထောင်ပါမယ် မောင်နဲ့လဲနည်း\nနည်းနေပေးပါဦး😛 အများကြီးချစ်တယ်🤎\n😘😘😘",
+    "partial": false,
+    "uncertainty": "Heading literally says 3.5 year, not 3 years 5 months. Local visual cross-check resolved နည်းနည်းနေပေးပါဦး; source spelling retained."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357759.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.4 Anniversary ပါမောင်\nအများကြီးချစ်တယ်နော်🫶🤎",
+    "partial": false,
+    "uncertainty": "Shorthand 3.4 without explicit year/month units."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357759.jpg"
+    ],
+    "monthNumber": null,
+    "side": "A",
+    "text": "Happy 3.4 Anniversary ပါမောင်လဲအများ\nကြီးချစ်တယ်နော်🤎😘",
+    "partial": false,
+    "uncertainty": "Shorthand 3.4 without explicit year/month units."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357760.jpg",
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357761.jpg"
+    ],
+    "monthNumber": 39,
+    "side": "A",
+    "text": "Happy 3year 3 months anniversary ပါ\nချစ်သူလေးရေ မောင်နားမှာ နေပီးလိုအပ်\n[…]ဖြည့်ဆည်းပေးနေတာကျေးဇူး\nအများကြီးတင်ပါတယ် ရည်းစားတစ်ယောက်\nအနေနဲ့အဲ့လောက်လုပ်ပေးစရာမလိုပေမယ့်\nမောင်ကိုအဲ့လိုဂရုစိုက်ပေးလို့ တကယ်ကျေနပ်\nရပါတယ် မောင်လဲ Lydia နားမှာပဲအကြာကြီး\nတူတူနေသွားမယ်နော် အများကြီးအများကြီး\nချစ်တယ်🤎အာဘွား😘😘😘😘",
+    "partial": true,
+    "uncertainty": "One phrase immediately after လိုအပ် is not reliably legible; […] marks that omission, not source text. Remaining complete message visible in 357760, overlapping prefix in 357761."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-14_357761.jpg"
+    ],
+    "monthNumber": 39,
+    "side": "B",
+    "text": "Happy 3years 3months Anniversary ပါ\nမောင်\nကြားထဲမှာ Lydia ငြီးငြူသမျှသည်းခံပေးပြီး\nနားလည်ပေးလို့ကျေးဇူးပါနော် ပိုပြီးနားလည်\nပေးပြီးချစ်ပေးပါ Lydia လည်းမောင်ကိုပိုချစ်\nမယ်နော် အကြာကြီးတူတူရှိပြီး နှစ်တွေအများ\nကြီးအတူတူမောင်နဲ့ဖြတ်သန်းချင်ပါတယ်\nအများကြီးချစ်တယ်နော်💌💋",
+    "partial": false,
+    "uncertainty": "Local enlargement resolves the previously omitted phrase as ငြီးငြူသမျှ; original colloquial spelling retained."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357762.jpg"
+    ],
+    "monthNumber": 38,
+    "side": "A",
+    "text": "Happy 3 yr 2 months anniversary လေးပါ\nချစ်သူလေးရေ ကျန်းမာရေးဂရုစိုက်ပါ မောင်\nကို များ\"ချစ်ပါ ကိုယ်ပျော်တာလေးတွေလုပ်\nပါ ကောင်း\"မွန်\"နေသွားကြမယ်နော် များကြီး\nချစ်တယ်🤎😘😘😘",
+    "partial": false,
+    "uncertainty": ""
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357762.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 3.2 Anniversary ပါမောင် မောင်\nလည်းကျန်းမာရေးဂရုစိုက်နော် တစ်ခါတစ်\nလေလေမောင်အပေါ်မှာအရမ်းဆိုးတာသိပါတယ်\nနားလည်သည်းခံပြီးချစ်ပေးပါနော်ဟီးး\nအများကြီးချစ်တယ် ဒီထက်လည်းပိုချစ်ကြ\nမယ်နော်🤎😘😘😘",
+    "partial": false,
+    "uncertainty": "Shorthand 3.2; adjacent outgoing message explicitly says 3 yr 2 months."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357763.jpg",
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357764.jpg"
+    ],
+    "monthNumber": 36,
+    "side": "B",
+    "text": "Happy 3yrs Anniversary ပါမောင်\nတူတူရှိနေတာဒီနေ့နဲ့ဆို 3နှစ်ပြည့်ပါပြီ ကြား\nထဲမှာအခက်ခဲတွေလည်းရှိတာပဲနော်\nအချိန်ကုန်တာမြန်လိုက်တာ😁 ခုရောနောက်\nရောအမြဲတမ်းအနားမှာ ရှိနေပေးပါ\nမယ်(မောင်လည်းရှိနေပေးပါ) lydiaကိုလည်းဒီ\nထက်အများကြီးပိုချစ်ပြီးအလိုလိုက်ပါ ဟီးးဟီးး\nမိန်းကလေးဆိုတော့စိတ်ဆိုးစိတ်ကောက်တာ\nရှိပါတယ်🤨(သေချာပြန်ချော့🤪-စိတ်ညစ်\nသလိုမနေနဲ့)\nနောက်နှစ်တွေအကြာကြီးနားလည်မှုချစ်\nခြင်းသစ္စာရှိမှု များစွာနဲ့ အတူတူရှိနေပေးကြ\nမယ်နော်.အများကြီးချစ်တယ်နော်💌💋💋",
+    "partial": false,
+    "uncertainty": ""
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357764.jpg"
+    ],
+    "monthNumber": 36,
+    "side": "A",
+    "text": "Happy 3 Yrs Anniversary pr ချစ်သူရေဘာ\nလိုလိုနဲ့သုံးနှစ်ကြီးတောင်ရှိသွားပါပြီ ဒီ\nအတောအတွင်းကောင်းကောင်းဆိုးဆိုးမောင်\nနားမှာနေပြီး မောင်အတွက်အကုန်လုံးတွေး\nပေးခဲ့တဲ့အတွက် ကျေးဇူးအများကြီးတင်ပါ\nတယ် ကျန်းမာရေးလဲဂရုစိုက်ပြီးကောင်း\nအောင်နေပါ နားလည်မှုရှိ\"နဲ့ဆက်ချစ်သွားကြ\nမယ်နော် အများကြီးအများကြီးချစ်တယ်အာ\nဘွား မွမွ🤎😘😘😘😘😘😘😘😘😘",
+    "partial": false,
+    "uncertainty": "Local visual cross-check resolves previously omitted phrase as အကုန်လုံးတွေး; emoji count transcribed visually."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357765.jpg"
+    ],
+    "monthNumber": null,
+    "side": "B",
+    "text": "Happy 2.11 Anniversary ပါမောင်\nအလုပ်ကြီးပဲဖိပြီးတော့ ကိုယ့်ကိုကိုယ်ပစ်ထား\nမနေနဲ့ဦးနော် ကျန်းမာမှလုပ်ချင်တာလုပ်နိုင်\nမှာ သိတယ်မလား?lydiaကိုလည်းမမေ့နဲ့ဦး\n😒 ချစ်တယ်များကြီး💌😘 ([…])",
+    "partial": true,
+    "uncertainty": "Shorthand 2.11; adjacent outgoing heading explicitly says 2yr11m. Final parenthetical phrase is not reliably legible; […] marks omission, not source text."
+  },
+  {
+    "source": [
+      "/Users/saimyothu/Downloads/photos/messages/photo_2026-11-30_06-34-19_357765.jpg"
+    ],
+    "monthNumber": 35,
+    "side": "A",
+    "text": "Happy 2yr11m Anniversary ပါLydiaရေ မ\nဟက်ပြီးအောင်လုပ်မိလို့အများကြီး\nတောင်းပန်ပါတယ်မောင်အရမ်းပင်ပန်းလို့\nအိပ်ပျော်သွားတာပါချစ်စရာLydiaလေးတစ်\nယောက်ပဲရှိတာမို့အချစ်တွေ\nအကုန်Lydiaအတွက်ပါပဲအလုပ်ပဲလုပ်တာ\nတဲ့Lydiaနဲ့ကောင်းကောင်းနေချင်လို့ပဲပါကွယ်\nလေ(မောင်ဒီနေ့ကိုမမေ့ဘူးနော်) အများ",
+    "partial": true,
+    "uncertainty": "Lower message remains obscured/cropped by search controls; final line and possible continuation omitted. Local enlargement resolves visible opening as မဟက်ပြီးအောင်လုပ်မိလို့ (source colloquial/possibly nonstandard spelling) and second former omission as တဲ့. No hidden ending reconstructed."
+  }
+]

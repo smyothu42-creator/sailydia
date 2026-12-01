@@ -1,0 +1,9 @@
+{
+  "videoId": "XHjxj78AYc0",
+  "previousSongsRemoved": true,
+  "sleeves": 1,
+  "embed": {"error": 150, "retry": "same unavailable result", "playbackVerified": false},
+  "animationPreview": {"scope": "temporary standalone scene, manually toggled visual state; no audio", "notesVisible": true, "notesHiddenOnStop": true},
+  "reducedMotion": "code path reviewed; not emulated",
+  "checks": {"build": "passed", "tests": 34}
+}

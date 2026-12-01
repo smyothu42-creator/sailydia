@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Four wire-hung room photographs open the existing photo lightbox, with keyboard alternatives and explicit close control.",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "6d4280c0c98931184ba3e7bbf919e35b0d905d71c225f12722b5e53abacf923e"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "dfea9aeb6642445eaf53ccee9a1bec1e11998ec5ac1657259c8c84c0fb0f55c2"
+    },
+    {
+      "path": "../../../src/book-room.js",
+      "sha256": "e94aac8a35893661b26fd908c4ba61251b170b59a07f60c18b158ea36007e33c"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-photos",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-viewer",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-photos",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "First wire photo enlarged",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "All four physical photos opened individually on direct clicks. Close and Escape returned to the room. Keyboard Enter opened photo 2 and Escape closed it. First enlarged photo visually inspected with preserved proportions.",
+      "steps": [
+        "Click each of four wire photos in room overview",
+        "Close with Close dialog or Escape between photos",
+        "Focus the photo 2 keyboard alternative and press Enter",
+        "Press Escape to return"
+      ],
+      "artifacts": [
+        {
+          "path": "desktop.png",
+          "kind": "image",
+          "sha256": "ef8a0b6aaf3f26816f81c9c9541fdd7e55e342e223beda036f19092fdc95aa0b"
+        }
+      ]
+    },
+    {
+      "id": "mobile-viewer",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Fourth wire photo enlarged",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 390,
+        "height": 844
+      },
+      "observed": "Photo, close button and watercolor control fit the narrow viewport. Close control returned to room.",
+      "artifacts": [
+        {
+          "path": "mobile.png",
+          "kind": "image",
+          "sha256": "253b042a87a82574ef92a901130fd21d24cb90b146de30331a5ae28a8312fb91"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Physical touch device not tested; pointer interaction verified in desktop browser."
+  ],
+  "build": "npm run build passed; existing chunk-size warning remains."
+}

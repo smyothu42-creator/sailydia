@@ -1,0 +1,259 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Moodboard-inspired procedural 3D house and paper UI, all six spaces plus phone entrance/map. Supplied moodboard is an aesthetic reference rather than a same-size UI target; no 1:1 fidelity claim. Requested phone override 390x844 produced measured CSS viewport 433x938; recorded measured dimensions.",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "../../../src/HouseScene.jsx",
+      "sha256": "dc2d2b080c7f66767395820fd2b9ca46da55691adc00034b29ab39f6747cdd7a"
+    },
+    {
+      "path": "../../../src/house-builders.js",
+      "sha256": "3bb1550c2b9ebe89125ea6e2a660681679273efcd23eae0afd57cf0052aec1ec"
+    },
+    {
+      "path": "../../../src/main.jsx",
+      "sha256": "c1504653f4b2cc5faf99214e5eecfd5513b60e764939675eb04e09b3718e1135"
+    },
+    {
+      "path": "../../../src/moodboard.css",
+      "sha256": "68d3e5e56d253e7e4c7386947afebeec9246bf29a8f0156c797aed2b5b3739a3"
+    },
+    {
+      "path": "../../../src/house.css",
+      "sha256": "743f39985e90bd7488e21a5098f7a6b5a6fca62e20308569502b495dcc6d553b"
+    },
+    {
+      "path": "../../../src/room.css",
+      "sha256": "bdce3a2163b5a267a17b81bf8e014ebba30a29ca509f8ee3d76fdabb7fa31bfe"
+    },
+    {
+      "path": "../../../src/styles.css",
+      "sha256": "ad0825f6233aa6fe01cdeb3a3b8c376e5c61aae1ae0884e0aca27519d270e05a"
+    },
+    {
+      "path": "../../../src/house-config.js",
+      "sha256": "1e8cc552ffc0478fc75249712d97657553c36e5c933f9a221e241283b522ed9b"
+    },
+    {
+      "path": "../../../src/components.jsx",
+      "sha256": "2e10818d3485f373c24cb0993a38f5bab96daaa94285296f7a945e179a180c34"
+    },
+    {
+      "path": "../../../public/sample-landscape.png",
+      "sha256": "ccbe84892c7a01faad3beadbd1eb80a84218a1c8985d5be7a1d6d69c949d444e"
+    }
+  ],
+  "comparison": "existing-system",
+  "reference": "User supplied Mood board.png, cream paper / watercolor botanicals / warm illustrated romance. Compared visually to supplied board and existing house baseline.",
+  "requiredChecks": [
+    {
+      "id": "entrance",
+      "kind": "visual"
+    },
+    {
+      "id": "hall",
+      "kind": "visual"
+    },
+    {
+      "id": "cafe",
+      "kind": "visual"
+    },
+    {
+      "id": "train",
+      "kind": "visual"
+    },
+    {
+      "id": "cabin",
+      "kind": "visual"
+    },
+    {
+      "id": "observatory",
+      "kind": "visual"
+    },
+    {
+      "id": "mobile-entrance",
+      "kind": "visual"
+    },
+    {
+      "id": "mobile-map",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "entrance",
+      "kind": "visual",
+      "status": "pass",
+      "state": "entrance",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "entrance.jpg",
+          "kind": "image",
+          "sha256": "378b9f3a7c1e13ea8f676f2421f23faa38f64be61a04dbf9f20be8bf96ce2855"
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "kind": "visual",
+      "status": "pass",
+      "state": "hall",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "hall.jpg",
+          "kind": "image",
+          "sha256": "85c5eda91447b8b383cf2b858b9932f1a67f3484926f476feb3a60dfb705c178"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "kind": "visual",
+      "status": "pass",
+      "state": "cafe",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "cafe.jpg",
+          "kind": "image",
+          "sha256": "f3afef8be2c19722020f15674746bd4e71f28c8c5e337fd8cb4dd227294bdf32"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "kind": "visual",
+      "status": "pass",
+      "state": "train",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "train.jpg",
+          "kind": "image",
+          "sha256": "8491627ed8a76b9cd3197833949947f103a2a2bbbe92f97744e9ba2090631cdb"
+        }
+      ]
+    },
+    {
+      "id": "cabin",
+      "kind": "visual",
+      "status": "pass",
+      "state": "cabin",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "cabin.jpg",
+          "kind": "image",
+          "sha256": "7c07c150973494f3b18878b2f1467a139781237d4c5a60ad6e382a161ecd746f"
+        }
+      ]
+    },
+    {
+      "id": "observatory",
+      "kind": "visual",
+      "status": "pass",
+      "state": "observatory",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (1422, 800).",
+      "artifacts": [
+        {
+          "path": "observatory.jpg",
+          "kind": "image",
+          "sha256": "c7ced0e850bbaa737c5f4280118251db657a1a79be75d4ef9d3aabb3340ff6a2"
+        }
+      ]
+    },
+    {
+      "id": "mobile-entrance",
+      "kind": "visual",
+      "status": "pass",
+      "state": "mobile-entrance",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (481, 1042).",
+      "artifacts": [
+        {
+          "path": "mobile-entrance.jpg",
+          "kind": "image",
+          "sha256": "2f6815ce882aad3e10501962dc57e40e38d257912bb29bf3a27e887a9edaa6b9"
+        }
+      ]
+    },
+    {
+      "id": "mobile-map",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-map",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "observed": "Inspected paper controls, legible ink text and muted botanical scene palette. No horizontal overflow observed on phone. Screenshot pixels (481, 1042).",
+      "artifacts": [
+        {
+          "path": "mobile-map.jpg",
+          "kind": "image",
+          "sha256": "6a06dcf55283d6e995aa18a8e88bf08015168b1b8d00f43365f73802013a8dfb"
+        }
+      ],
+      "steps": [
+        "Open entrance doorway label",
+        "Navigate through room dock",
+        "Open house map on phone",
+        "Press Escape to dismiss map"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "No Tripo credentials or generated GLB.",
+    "Procedural geometry remains visibly 3D; not a hand-painted portrait reproduction.",
+    "No physical phone GPU test or saved motion verification.",
+    "Letter panel opened and visually inspected before final grain/header adjustment; no final panel capture.",
+    "Build succeeds with existing large Three.js chunk warning; 8 tests passed."
+  ]
+}

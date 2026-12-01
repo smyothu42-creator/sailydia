@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Room-dressing pass: curtained window, knit throw over the chair back, polaroid wire on the left wall, and the record-sleeve crate with three bundled melodies.",
+  "date": "2026-12-01",
+  "environment": {
+    "app": "Vite dev server on 127.0.0.1:5180",
+    "browser": "Headless Google Chrome with SwiftShader, driven over CDP at 1440x900 and 390x844"
+  },
+  "checks": [
+    {
+      "id": "tests",
+      "observed": "npm test: 28 tests pass. The melody test asserts three bundled melodies with unique local /<name>.wav sources and files over 300 kB in public/.",
+      "artifact": null
+    },
+    {
+      "id": "build",
+      "observed": "npm run build succeeds; the only warning is Vite's >500 kB chunk notice for the Three.js view.",
+      "artifact": null
+    },
+    {
+      "id": "room-desktop",
+      "observed": "After clearing localStorage, a 1440x900 screenshot of the fresh overview shows the three record sleeves standing in a wooden crate beside the gramophone with readable titles, the curtained window with a rod and finials, the cream knit throw folded over the chair back, and four polaroids hanging on a wire on the left wall. No labels, plaques or coloured halos were added.",
+      "artifact": null
+    },
+    {
+      "id": "polaroid-wire",
+      "observed": "A close-up of the first wire read as a heavy broken sag. It was reworked as a near-level quadratic wire (0.22-unit sag) tied to two brass wall pins, each polaroid hanging from a brass ring threaded on the wire with a flat clip and a roughly 2-degree in-plane tilt. A 3x crop of the left wall at 1440x900 confirmed the straighter line, end pins and ring clips; npm test (28) and the production build still pass.",
+      "artifact": null
+    },
+    {
+      "id": "room-mobile",
+      "observed": "After a follow-up request, the narrow pose was re-solved from position [6,18,83] / target [5,-2,-6] / fov 62 to position [-2,18,106] / target [-3,-2,0] / fov 56. A 390x844 screenshot then showed all four polaroids on the wire at the left edge, with the desk, plaque, chair, gramophone and crate still inside; the room reads about 13% smaller and the gramophone horn tip sits at the frame edge. A 5x crop confirmed each polaroid frame is complete.",
+      "artifact": null
+    },
+    {
+      "id": "mobile-taps",
+      "observed": "CDP touch taps at 390x844 with the new pose opened the scratch card, the jigsaw and the soundtrack (both the gramophone and the front sleeve), and tapping the closed book set data-approach to walking. No runtime exceptions were reported.",
+      "artifact": null
+    },
+    {
+      "id": "sleeve-day",
+      "observed": "A CDP canvas tap at 1440x900 on the top sleeve opened the soundtrack dialog with 'တီးလုံး ၁ · နေ့ခင်း' pressed and <audio src=\"/demo-melody.wav\"> paused at 0:00, loop and preload=\"none\".",
+      "artifact": null
+    },
+    {
+      "id": "sleeve-evening",
+      "observed": "A tap on the middle sleeve opened the dialog with 'တီးလုံး ၂ · ညနေခင်း' pressed and <audio src=\"/melody-evening.wav\"> paused at 0:00, loop and preload=\"none\".",
+      "artifact": null
+    },
+    {
+      "id": "sleeve-rain",
+      "observed": "A tap on the front sleeve opened the dialog with 'တီးလုံး ၃ · မိုးဖွဲ' pressed and <audio src=\"/melody-rain.wav\"> paused at 0:00, loop and preload=\"none\". The mobile 390x844 dialog wrapped the melody row onto two lines without overflow.",
+      "artifact": null
+    },
+    {
+      "id": "console",
+      "observed": "A fresh-load CDP probe reported no runtime exceptions; the room reached data-approach=\"overview\".",
+      "artifact": null
+    }
+  ],
+  "limitations": [
+    "Actual sound output was not verified in headless Chrome; only the audio element state (paused at 0:00, loop, preload none) was observed.",
+    "The YouTube embeds still report 'Video unavailable' in headless Chrome and remain unverified.",
+    "Physical touch, screen-reader output and OS reduced-motion emulation were not exercised.",
+    "The 12-second day melody predates this pass; the evening and rain melodies are new local synthesis outputs."
+  ]
+}

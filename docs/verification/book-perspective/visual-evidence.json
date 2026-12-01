@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Manual book perspective controls, existing book appearance preserved",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "76751424482b2df2d5cb2f2d5097a2babcf9b19b304729b6ab64367bcc831d8a"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "7716acd7775a4a3393bb2aad0e7c72a99be3e91f4d1dab316ece4e17c0e43505"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "c21eaa22b77a8522e006503db15f339efbeead4f23eac6306829e1f7d712dcc0"
+    }
+  ],
+  "comparison": "existing-system",
+  "requiredChecks": [
+    {
+      "id": "desktop-controls",
+      "kind": "interaction"
+    },
+    {
+      "id": "narrow-controls",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-controls",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Open book, perspective mode, after ArrowRight",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 735,
+        "height": 818
+      },
+      "steps": [
+        "Enabled Perspective on cover",
+        "Dragged the cover to rotate it",
+        "Reset view",
+        "Used ArrowRight to rotate",
+        "Used Zoom in and Zoom out",
+        "Returned to reading and opened book",
+        "Enabled Perspective and pressed ArrowRight; stayed on opening spread"
+      ],
+      "observed": "Labeled toggle, instructions and actions are visible. Cover drag and keyboard rotation change projected book orientation. ArrowRight in perspective does not navigate pages. Returning to reading restores page interaction. No console errors observed.",
+      "artifacts": [
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "80a68ed0bdcd67101b7a1b24f22ef1100f4922b8012b1fe124ee00c78783c331"
+        }
+      ]
+    },
+    {
+      "id": "narrow-controls",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Single-page open book, perspective mode after Zoom in",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 333,
+        "height": 721
+      },
+      "steps": [
+        "Applied responsive viewport override",
+        "Reset perspective",
+        "Clicked Zoom in",
+        "Returned to reading",
+        "Clicked Next book spread and observed folio 2"
+      ],
+      "observed": "Perspective toolbar wraps and all actions remain visible. No horizontal document overflow (scrollWidth 333). Zoom changes the rendered size. Page navigation works after leaving perspective. Viewport override restored afterward.",
+      "artifacts": [
+        {
+          "path": "mobile.jpg",
+          "kind": "image",
+          "sha256": "feaddbf9255754c4e179209219a6142184f8bc9d0f873c421b517b3ddb7a2d09"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Physical two-finger touch gestures and right-mouse panning were not exercised; OrbitControls bindings are enabled.",
+    "Reduced-motion setting was not separately exercised for this change."
+  ]
+}

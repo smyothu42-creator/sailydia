@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Remove reading-view room/lamp buttons; dismiss the physical album with an animated camera return on an outside tap or Escape.",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "306637712bb68af01c694a6597bfa6df1b2c4ddd7ff3a54e7545d07d0261038c"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "aeccc71b90ea60e44f19d548c4b3fe007aca5130b7108ffc4040a8e28c47011d"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-outside-tap",
+      "status": "pass",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Reading view has zero .book-room-return controls. Tapping page text retained complete; outside tap entered leaving, a screenshot showed camera pulling back, and the final view was overview. Route stayed #book/year-1.",
+      "steps": [
+        "Enter book from overview",
+        "Tap page text",
+        "Tap bare desk outside book",
+        "Inspect intermediate and final rendered frames"
+      ]
+    },
+    {
+      "id": "phone-outside-tap",
+      "status": "pass",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser (390×844 override; measured CSS viewport 433×938)",
+        "width": 433,
+        "height": 938
+      },
+      "observed": "One readable album page; outside desk tap entered leaving, an intermediate screenshot showed book receding, then overview.",
+      "steps": [
+        "Enter year-1 on narrow viewport",
+        "Tap bare desk above book",
+        "Inspect intermediate frame and final overview"
+      ]
+    },
+    {
+      "id": "gesture-and-keyboard",
+      "status": "pass",
+      "observed": "Before the added animation, dragging outside the book retained complete and changed view; Escape returned to overview. After animation was added, Escape uses the same leaveBook handler; final animated Escape behavior was not separately exercised."
+    }
+  ],
+  "unresolved": [
+    "Screenshots were inspected inline through CUA; local image files and continuous motion recording were unavailable through the used API. No saved-video motion verification or evidence-integrity checker was run.",
+    "Reduced-motion branch and physical touch were not exercised.",
+    "Final animated Escape branch was checked in source, not re-exercised in browser."
+  ]
+}

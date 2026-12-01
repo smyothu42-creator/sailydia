@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Persistent furnished watercolor room with direct orbit, zoom, reset and page-preserving return to reading",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book-room.js",
+      "sha256": "73cafc82f6d9a112b61c468264c5bbcb2ab7c5b54775ce8af39abb07b41ab740"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book-pov.js",
+      "sha256": "4800032e661753fbe75bf61e266029bbb52af51ff206becf0dad1aa8a0159085"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/ThreeBookView.jsx",
+      "sha256": "88e3266b86912d27ad80289a32f8ec0e4ece4dafaaed28e2ca44f648e3f67e15"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/BookApp.jsx",
+      "sha256": "1a69a71de7974a50324be429c5b72ca9c8172e6f14828a42a0e0d807aeea9198"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book.css",
+      "sha256": "efdac635aacda33f600d901d55bb4794f6420896dc9b021261f212617e557fd6"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/public/illustrations/sprig-daisy-cut.webp",
+      "sha256": "1373ef41bf9968326b1aa18ea69ac5a51a0b7b3f41e6259c32cd4757dac63661"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/public/illustrations/cafe-corner.webp",
+      "sha256": "27affb9c62d59f7132522dd8e7cd00dbe3ad83ff544d6a027c02161ad234a63b"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/public/illustrations/dusk-bench.webp",
+      "sha256": "d77f3428151549fb3595cb1a33cbe5724c55bb750c29d23bb25cbbee71af9ad2"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/public/illustrations/garden-gate.webp",
+      "sha256": "351031f23b829ce8e9809fade53ce37c85a1ee19c541d549719374201fbeba1c"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-room",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-room",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "walk",
+      "kind": "motion"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-room",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-room",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Load root URL",
+        "Leave overview standing",
+        "Inspect room and furnishings"
+      ],
+      "observed": "Room remains visible until chosen. Table, walls, ceiling, window, bookshelf, vase/bouquet, two framed illustrations, planter, armchair, floor lamp and rug are visible.",
+      "artifacts": [
+        {
+          "path": "desktop-room.png",
+          "kind": "image",
+          "sha256": "7fc67139e4ec4604c18e991356595f3f5f40782739c108261f6dd833538db09f"
+        }
+      ]
+    },
+    {
+      "id": "desktop-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Drag room canvas",
+        "Inspect changed camera",
+        "Reset view"
+      ],
+      "observed": "Room camera changes from 8,18,48 to 37.11,30.80,17.03. Exterior wall backfaces reveal the room during orbit. Reset restores the overview.",
+      "artifacts": [
+        {
+          "path": "desktop-room-drag.png",
+          "kind": "image",
+          "sha256": "f04c51fad5b3732bcc6b2c05b65510bb09b27e97a3fadeced94fea4c7af61ef2"
+        }
+      ]
+    },
+    {
+      "id": "mobile-room",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-room",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Load #book/year-1 at narrow viewport",
+        "Inspect overview",
+        "Press ArrowRight on room region"
+      ],
+      "observed": "Room and furnishings remain visible. ArrowRight changes the room camera to 11.43,18,85.71 and preserves #book/year-1.",
+      "artifacts": [
+        {
+          "path": "mobile-room.png",
+          "kind": "image",
+          "sha256": "b0babdf0e84e86905efc6ac9ebc3804c848bfae89e7a8dbe47e2f90fffe3f9a1"
+        }
+      ]
+    },
+    {
+      "id": "mobile-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Reset room view",
+        "Drag canvas",
+        "Walk toward the current book page"
+      ],
+      "observed": "Room rotates by mouse drag at narrow width. Walking from the adjusted view finishes at year-1.",
+      "artifacts": [
+        {
+          "path": "mobile-room-drag.png",
+          "kind": "image",
+          "sha256": "6710ae0f1bd786d17e15521b3b29be3cb4f0a49647326eba1ba9189380dacde4"
+        }
+      ]
+    },
+    {
+      "id": "mobile-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-reading",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Walk from room to year-1",
+        "Inspect letter shelf",
+        "Choose room return"
+      ],
+      "observed": "Reading page is preserved. Return to room works; room overview does not silently change the page.",
+      "artifacts": [
+        {
+          "path": "mobile-reading.png",
+          "kind": "image",
+          "sha256": "781031b21fdfeee76ae0487a4de293114d9412e1834ed7c69bd8e04008ce2f85"
+        }
+      ]
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-reading",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Walk from closed cover",
+        "Wait for cover opening",
+        "Inspect reading controls",
+        "Return to room"
+      ],
+      "observed": "The book opens after the deliberate walk. Reading and return-to-room controls are available.",
+      "artifacts": [
+        {
+          "path": "desktop-reading.png",
+          "kind": "image",
+          "sha256": "c382613c878e790647acb63732e438eef626c46eeb64284109f36c0b33705bdb"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "kind": "motion",
+      "status": "pass",
+      "state": "Standing room → deliberate walk → opened book",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Choose walk button",
+        "Capture sequential live screenshots",
+        "Check settled opening route and cover",
+        "Inspect sampled transition frames"
+      ],
+      "observed": "116 live screenshots sampled through the walk and cover opening. Final state is complete / 1.0000 / #book/opening.",
+      "artifacts": [
+        {
+          "path": "walk-to-book.mp4",
+          "kind": "video",
+          "sha256": "5c6c9fb7d73bb17d9a5786540a51915cb3e356dcd15ef0d68740a3fb3428678a"
+        },
+        {
+          "path": "walk-contact.jpg",
+          "kind": "image",
+          "sha256": "e5a08ebf5e5b7c3bd7f60b81390f3410cbc19be0816c0b7c0a2a24a8e544d019"
+        }
+      ]
+    }
+  ],
+  "consoleErrors": [],
+  "unresolved": [],
+  "additionalObservations": [
+    "Mouse wheel zoom changes room camera from 8,18,48 to 4.80,11.27,31.51.",
+    "Direct #book/year-1 entry starts in the room and preserves that page on entry into reading.",
+    "Viewport override was reset and the furnished room was opened visibly as the deliverable."
+  ],
+  "limitations": [
+    "Narrow viewport is effective 433x938 for a requested 390x844 override under current browser zoom.",
+    "Physical touch/pinch, screen-reader output and OS reduced-motion emulation were not exercised.",
+    "Preview video is assembled from live screenshots, not a sustained frame-rate measurement.",
+    "Room navigation is orbit, zoom and bounded pan; the walk-to-book is a guided camera path."
+  ]
+}

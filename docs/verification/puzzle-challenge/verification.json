@@ -1,0 +1,103 @@
+{
+  "scope": "Single randomly drawn 3×3 jigsaw prize shown beside the board before the round, with a fixed two-minute deadline and four watercolor rewards",
+  "checks": [
+    "The piece-count select, the four-card prize grid and the written setup are gone; the dialog DOM holds no select and exactly one prize card",
+    "Before the round starts, one randomly drawn watercolor prize (မာလာရှမ်းကော on desktop, အကျီ on phone) is shown beside the board under the small tag ဒီပုံအတွက် ဆု; at 1280×900 the card sits to the right of the board (card left 799 against board right 700) and at 390×844 it stacks below the board without overlapping",
+    "Pressing ဆော့မယ် keeps the same shown prize, starts the 120-second timer and shows the slim sticky timer row",
+    "A real nine-piece solve awarded the shown prize, added the check badge and kept the won card visible next to the reference photo",
+    "After the win, ထပ်ဆော့မယ် returned to a fresh ready round with a newly drawn prize card, an empty nine-slot board and the ဆော့မယ် button, with no leftover continue panel",
+    "No horizontal overflow or clipping at 1280×900 or 390×844; the ready actions, help line and running timer stayed inside the dialog",
+    "The won-prize strip, moves counter and solved paragraph stayed removed",
+    "No runtime exceptions were reported by CDP during either run"
+  ],
+  "sources": [
+    {
+      "path": "src/puzzle-challenge.js",
+      "sha256": "eb9218ab0dba57618fff451916a26385b0c33811e6cabfb55bf26043b1b3d90a"
+    },
+    {
+      "path": "src/puzzle-challenge.test.js",
+      "sha256": "8fd768b57a5d91f4b9b20c72621e270c73467eeaaa3d446379e20ee4a0b3de3c"
+    },
+    {
+      "path": "src/PuzzleChallenge.jsx",
+      "sha256": "8786272c714d112514a704ba76da232c5bc84d8be7a96a9adf552d066cf8357d"
+    },
+    {
+      "path": "src/JigsawPuzzle.jsx",
+      "sha256": "2cdfadf52bb7553ab86149fa6923494e20697523ffffa9cb5e6c795dccd76ecb"
+    },
+    {
+      "path": "src/BookApp.jsx",
+      "sha256": "de76cd17dad41f51a7371ce2037b62219a042a33facff10a1f6cb8072593d94b"
+    },
+    {
+      "path": "src/PuzzlePhotoPicker.jsx",
+      "sha256": "5d3a3cbb6c62b29ff914379f2f07842aeae6b4c36bbe7590830d542afaa130f4"
+    },
+    {
+      "path": "src/book.css",
+      "sha256": "4add2adf10f2827b50bc28b453c0847358ec0bf0a977d8e1bedffe24faff1779"
+    },
+    {
+      "path": "public/illustrations/prize-hot-pot.webp",
+      "sha256": "baa54f6e15ceda345006d0c0784e93a326c88511e860fdfe76e00822a15d63f5"
+    },
+    {
+      "path": "public/illustrations/prize-cardigan.webp",
+      "sha256": "ef7a9d9874e782c474ced65a871f83b841de5dd2cd881807fe1275e9b3938c13"
+    },
+    {
+      "path": "public/illustrations/prize-mala.webp",
+      "sha256": "0d059a08fb83107aaac1baf217c0af70f97d5e47b318a16b9a4d646f2f525199"
+    },
+    {
+      "path": "public/illustrations/prize-noodles.webp",
+      "sha256": "f58071b82cf1de7c655ece56bfa234c1efd6107bf04130fd60edc5609bdb39ee"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "ready-desktop.png",
+      "sha256": "d47301440b0e02b6f65ba0b0bd1404c89b0b952d2b85e30146bd421c076a30e8"
+    },
+    {
+      "path": "running-desktop.png",
+      "sha256": "3151b80373501d1c6153c52d1bf41ea6f6175644cfb55c3d1305752901bdbb7b"
+    },
+    {
+      "path": "won-desktop.png",
+      "sha256": "60d1b3e86bfdc10008d6f81d5072cfef230a8d7d48b0a04c942f20a8fcdc7b08"
+    },
+    {
+      "path": "again-desktop.png",
+      "sha256": "0f8cabb471fdc97b5e5fcbe95878aa10fe87b5f66b8d200b7d6b55a9277ab0de"
+    },
+    {
+      "path": "ready-mobile.png",
+      "sha256": "d2d44eda174bc0fdb2f0ebccd83274e7105e958682f35012c8bfadefee8a861d"
+    },
+    {
+      "path": "running-mobile.png",
+      "sha256": "8da8d7469134300cc68031ce2b02b47c26d11be7669e7d2db7ed282c52fb9da2"
+    },
+    {
+      "path": "won-mobile.png",
+      "sha256": "f33f297eb65ad37a1c2a830f36bc543dcc83d971775cbeef0a583d746bbf3fe5"
+    },
+    {
+      "path": "again-mobile.png",
+      "sha256": "e015c35d825553ba71bb548dbaa803c5bfa7dfcda9afb6698ba54a4b706bd154"
+    }
+  ],
+  "validation": [
+    "34 tests passed",
+    "Production build passed; existing large Three.js bundle advisory"
+  ],
+  "limitations": [
+    "Physical touch and screen-reader speech were not exercised",
+    "Timer expiry and answer disqualification were covered by unit tests, not replayed in the browser this pass",
+    "On phones the prize card sits below the board because the board takes the full width",
+    "Won rewards are saved only in this browser; no purchase or redemption is performed"
+  ]
+}

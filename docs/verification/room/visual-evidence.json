@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Replacement of the rejected scrapbook with an interactive memory room. Current capture set supersedes the earlier scrapbook receipt.",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "../../../src/main.jsx",
+      "sha256": "07ecda361d9203e00ce5ee7bfec63ca7b675e19dcd4a5d7c546a4d14a475ebdf"
+    },
+    {
+      "path": "../../../src/components.jsx",
+      "sha256": "2b87ea9de91bf67e270146b41b75bc7c6f9d68ed297570971ace3684e6713497"
+    },
+    {
+      "path": "../../../src/RoomScene.jsx",
+      "sha256": "729a8bfeffcb4708368df1ab460cd5e3d654d11f4e7a3c02fc80668d0328dd50"
+    },
+    {
+      "path": "../../../src/room-config.js",
+      "sha256": "11e15eec622d2877bb6965859288c49f0ca5a0d489777bff7436c920321d259c"
+    },
+    {
+      "path": "../../../src/styles.css",
+      "sha256": "ad0825f6233aa6fe01cdeb3a3b8c376e5c61aae1ae0884e0aca27519d270e05a"
+    },
+    {
+      "path": "../../../src/room.css",
+      "sha256": "bdce3a2163b5a267a17b81bf8e014ebba30a29ca509f8ee3d76fdabb7fa31bfe"
+    },
+    {
+      "path": "../../../src/data.js",
+      "sha256": "2f0bf86da83261ba55a23c23f3fab37fdd7e728465482acf56fd6e34b5e236bb"
+    },
+    {
+      "path": "../../../index.html",
+      "sha256": "f1a2b3b847d4c28b7971171cdaf8c2cee0cd9556e2e51b42bda2ce19979a25ae"
+    },
+    {
+      "path": "../../../public/sample-landscape.png",
+      "sha256": "ccbe84892c7a01faad3beadbd1eb80a84218a1c8985d5be7a1d6d69c949d444e"
+    },
+    {
+      "path": "../../../public/demo-melody.wav",
+      "sha256": "d6e15110b897d434f52ba78016638ea56dcbca25660e963cc970c2cce172cc1a"
+    },
+    {
+      "path": "../../../package.json",
+      "sha256": "bd880cd6201941418114dd3f1ead981a6323a3404a714b0c4c3ad1950569901a"
+    },
+    {
+      "path": "../../../package-lock.json",
+      "sha256": "5301580b7860199308e1a1742ce2bd4973a6b0ef76d8254ac24a384526ade0a9"
+    },
+    {
+      "path": "../../../vite.config.js",
+      "sha256": "0ea84b4e2909b04e4c1cb1b92392a9f85bcb46605472763b15935d3498ba8ed3"
+    }
+  ],
+  "comparison": "target",
+  "target": {
+    "path": "../../design/room-target.png",
+    "kind": "image",
+    "sha256": "66f9dc0f57faf3aa8a48fb454c4a9e6610b96e05c7adebadc4c4a9eaa44e54b1"
+  },
+  "requiredChecks": [
+    {
+      "id": "desktop-room",
+      "kind": "visual"
+    },
+    {
+      "id": "spatial-controls",
+      "kind": "interaction"
+    },
+    {
+      "id": "activities",
+      "kind": "interaction"
+    },
+    {
+      "id": "phone-controls",
+      "kind": "interaction"
+    },
+    {
+      "id": "exact-target",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-room",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Room overview and photo wall",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "observed": "Inspected complete native captures at 843x684 pixels. Room geometry, shadows, object labels, HUD and dock are visible. No document scroll or horizontal overflow. Saved native screenshots after discovering that the DOM screenshot API cropped captures at this browser scale.",
+      "artifacts": [
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "3a92aefd61bc03004017174270fa2148252f56d3f33f86477689fc71b36c2072"
+        },
+        {
+          "path": "memories.jpg",
+          "kind": "image",
+          "sha256": "0b9b043b1784f38e9f917bd33da99a0f3023a9ece25f77481eb326110479e8b7"
+        }
+      ]
+    },
+    {
+      "id": "spatial-controls",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Room -> physical photo frame -> memories -> room",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "steps": [
+        "Clicked a visible physical photo frame on the canvas, not its hotspot pill; Memories opened",
+        "Pressed Escape; room route restored and focus returned to Room button",
+        "Browser Back also returned from Memories to room",
+        "Pressed ArrowRight with canvas focused; projected memory label moved from x217.167 to x228.839 and room perspective visibly changed",
+        "Pressed Home to restore the overview"
+      ],
+      "observed": "Fixed late-added mesh ownership in raycast registration and retested direct mesh clicks. Keyboard rotation changes camera position. These stills demonstrate state changes, not measured motion smoothness.",
+      "artifacts": [
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "3a92aefd61bc03004017174270fa2148252f56d3f33f86477689fc71b36c2072"
+        },
+        {
+          "path": "memories.jpg",
+          "kind": "image",
+          "sha256": "0b9b043b1784f38e9f917bd33da99a0f3023a9ece25f77481eb326110479e8b7"
+        },
+        {
+          "path": "rotated.jpg",
+          "kind": "image",
+          "sha256": "07ddde6c661137a813bbe6bfc9700a8cd20d44a14b96ce2e0a69bc0dd1908a26"
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Memory paging, letters, music, quiz, plans and creator",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "steps": [
+        "Next memory changed 1 of 5 to 2 of 5",
+        "Opened an Open When note, returned to notes",
+        "Opened main letter at the writing desk",
+        "Music play advanced currentTime with readyState 4; pause updated Sound off",
+        "Header sound control also played while the Music panel was hidden",
+        "Quiz wrong answer showed correction and focused Next question; quiz entry focused question heading",
+        "Created, completed and removed QA room test plan; original plan retained",
+        "Opened creator and saved unchanged draft successfully",
+        "Switched from scrolled quiz to Tomorrow; panel scrollTop reset to 0"
+      ],
+      "observed": "Reused local draft schema and controls. Fresh post-fix console warning/error query returned an empty list. Source/data unit tests passed separately; media upload and backup browser flows remain unverified from prior scope.",
+      "artifacts": [
+        {
+          "path": "memories.jpg",
+          "kind": "image",
+          "sha256": "0b9b043b1784f38e9f917bd33da99a0f3023a9ece25f77481eb326110479e8b7"
+        },
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "3a92aefd61bc03004017174270fa2148252f56d3f33f86477689fc71b36c2072"
+        }
+      ]
+    },
+    {
+      "id": "phone-controls",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Phone overview, memories, quiz feedback and plans",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 389,
+        "height": 843
+      },
+      "steps": [
+        "Checked all six dock controls: measured about 59x59 CSS pixels each",
+        "Opened Memories from dock",
+        "Entered quiz, submitted wrong answer; focus moved to Next question and it remained reachable",
+        "Opened Tomorrow; no page overflow and panel scroll reset to 0",
+        "Sound button retained an explicit accessible label after text was visually hidden"
+      ],
+      "observed": "Responsive camera and bottom sheet inspected. Some scene objects sit outside the narrow view; every activity remains available through dock navigation. Native 390x844 captures include host/browser scaling margins; do not infer exact scene pixel geometry or physical-device performance from them.",
+      "artifacts": [
+        {
+          "path": "mobile.jpg",
+          "kind": "image",
+          "sha256": "2b00f6b54e9dc7be4eed51a806e4b0a4c58de9759b86964abe2333cb82ff8d04"
+        },
+        {
+          "path": "mobile-memories.jpg",
+          "kind": "image",
+          "sha256": "b28fae0017e8421dd9efd9dd72aa8265e84a3f58c3db61fd5402b041112f98ec"
+        }
+      ]
+    },
+    {
+      "id": "exact-target",
+      "kind": "visual",
+      "status": "blocked",
+      "state": "Generated reference comparison",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "observed": "Generated target is 1536x1024; actual room is an authored stylized Three.js adaptation with simplified furniture/materials and a different viewport. Spatial composition and object navigation were adopted; exact texture, typography and pixel matching are not established.",
+      "artifacts": [
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "3a92aefd61bc03004017174270fa2148252f56d3f33f86477689fc71b36c2072"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "No 1:1 target fidelity claim; the procedural room has simplified materials and geometry.",
+    "Real phone performance, motion video/FPS, reduced-motion runtime emulation and forced WebGL failure were not tested.",
+    "Native upload/download/import recovery remains unverified; draft schema round-trip and invalid-data rejection are unit-tested."
+  ],
+  "historical": true,
+  "supersededBy": "../house/visual-evidence.json"
+}

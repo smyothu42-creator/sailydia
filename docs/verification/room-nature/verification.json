@@ -1,0 +1,58 @@
+{
+  "scope": "Window rain, independent local rain audio, pressed-flower draft and watering plant",
+  "checks": [
+    "Rain toggle on/off, with rain sound independently on while rain off",
+    "Audio start/stop changed the playback state without browser errors; no autoplay",
+    "Physical windowsill pot click starts growth, completed model-derived growth value verified as 1",
+    "Repeated watering retains the grown plant",
+    "Physical flower on the book opens draft note",
+    "Phone reading-page pressed flower opens and closes draft note",
+    "Escape closes note without entering the book",
+    "Desktop and 433x938 CSS viewport inspected; viewport reset"
+  ],
+  "sources": [
+    {
+      "path": "src/room-nature.js",
+      "sha256": "ccf28d105ec01ded9cf377f4f8c95f970f48f847561ba9f91e9107bb9b44225d"
+    },
+    {
+      "path": "src/RoomNatureControls.jsx",
+      "sha256": "2026e2c31406710dc8cca25026a2c65b5ad51c14ea76cc344dad5db01cb3e542"
+    },
+    {
+      "path": "src/book-room.js",
+      "sha256": "00643170d4ad21ea5553af7c3c784f7a59628d935d26595862b14674e6748156"
+    },
+    {
+      "path": "src/ThreeBookView.jsx",
+      "sha256": "c5e3213cf682429987826c227789d3175ff917769a37183ad02ca9448611fdab"
+    },
+    {
+      "path": "src/book.css",
+      "sha256": "80412f06f720b003e459f228df8d1376dd2d9c016466ff143ab90bcce49eb113"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "desktop-watered-rain.png",
+      "sha256": "f4ce858a77c1d6a3408065c9e2fbe28139e7728aac538ad33d15e75d4d118cec"
+    },
+    {
+      "path": "flower-note.png",
+      "sha256": "9db7c4318d20818b4083a42b467ccc7d461096a377cd1b5c61f11f0a45dc028b"
+    },
+    {
+      "path": "mobile-night-rain.png",
+      "sha256": "85bd24ad7125be7c06c1e72891a1349ea1a0a2d5a8a900ebf1856c5846aef63d"
+    }
+  ],
+  "validation": [
+    "Existing automated suite passed",
+    "Production build passed; existing large Three.js chunk advisory"
+  ],
+  "limitations": [
+    "Physical touch, listening quality and screen-reader speech not verified",
+    "Reduced-motion code implemented; OS preference not emulated",
+    "Weather, plant growth and audio state are session-only"
+  ]
+}

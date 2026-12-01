@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Repair broken-looking coffee handle and smooth cup/saucer geometry and porcelain material. Compare with supplied 712×450 defect screenshot and existing room visual system.",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book-room.js",
+      "sha256": "2893f21e4b1c0f6d87aa9728540d7c8ea99a21590d9b5744998c93cf34256baa"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/ThreeBookView.jsx",
+      "sha256": "a8493b786ceef014510890ca49bd9c8d3a3d85e410d245d4935f040c6ec54e97"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop",
+      "kind": "visual"
+    },
+    {
+      "id": "phone",
+      "kind": "visual"
+    },
+    {
+      "id": "closeup",
+      "kind": "visual"
+    },
+    {
+      "id": "top",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop",
+      "status": "pass",
+      "state": "App room overview, reduced motion",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome / SwiftShader",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Cup sits upright on the desk with an attached handle and intact lip.",
+      "artifacts": [
+        {
+          "path": "room-desktop.png",
+          "kind": "image",
+          "sha256": "fcddca42eafb7b83742baa69a48c8e5e3540889f5b00a28f6829924ad27ba402"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "status": "pass",
+      "state": "App room overview, reduced motion",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome / SwiftShader",
+        "width": 390,
+        "height": 844
+      },
+      "observed": "Cup remains in place on the desk at phone size.",
+      "artifacts": [
+        {
+          "path": "room-phone.png",
+          "kind": "image",
+          "sha256": "ad0646fa188564eac1c80e3edb3c510732aacb06c715f8a92215e3c6a9358fd7"
+        }
+      ]
+    },
+    {
+      "id": "closeup",
+      "status": "pass",
+      "state": "Actual createBookRoom builder rendered with production lighting and environment, close camera",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome / SwiftShader",
+        "width": 1000,
+        "height": 760
+      },
+      "observed": "Both handle ends join the cup wall; smooth continuous porcelain lip and saucer, dark reflective coffee.",
+      "artifacts": [
+        {
+          "path": "cup-closeup.png",
+          "kind": "image",
+          "sha256": "b1ab8232250efc6347750e2a5b6286c9acfab837fb81bde065e4582f1e027644"
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "status": "pass",
+      "state": "Same room builder, overhead camera",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome / SwiftShader",
+        "width": 1000,
+        "height": 760
+      },
+      "observed": "Continuous circular rim, filled coffee surface, smooth saucer edge.",
+      "artifacts": [
+        {
+          "path": "cup-top.png",
+          "kind": "image",
+          "sha256": "a022935736bf11f3d56b9b61a5e4dbb5943dcfd541a01d066d6821885b4824e1"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "build": "npm run build passed; existing chunk-size advisory remains",
+    "runtimeExceptions": []
+  },
+  "unresolved": []
+}

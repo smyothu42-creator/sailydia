@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Room keepsakes pass: bookshelf scratch card, jigsaw wall painting, music box on a side table, and the dialogs each opens.",
+  "date": "2026-12-01",
+  "environment": {
+    "app": "Vite dev server on 127.0.0.1:5178",
+    "browser": "Headless Google Chrome with SwiftShader, driven over CDP at 1422x800"
+  },
+  "checks": [
+    {
+      "id": "tests",
+      "observed": "npm test: 25 tests pass, including story dates, letter data, book routes, scratch topics and swap helper tests. No automated test targets the room meshes or the jigsaw component.",
+      "artifact": null
+    },
+    {
+      "id": "build",
+      "observed": "npm run build succeeds; the only warning is Vite's >500 kB chunk notice for the Three.js view.",
+      "artifact": null
+    },
+    {
+      "id": "room-props",
+      "observed": "Screenshot of the fresh overview shows the closed book on the desk, the shelf card standing on the bookshelf top beside a pencil and flat volumes, the jigsaw painting on the right wall with its plaque, and the open music box with a drifting note on the round table at the open front-right floor beside the armchair.",
+      "artifact": null
+    },
+    {
+      "id": "tap-scratch",
+      "observed": "A direct canvas tap on the shelf card at 1422x800 opened the dialog titled ခဲခြစ်ကတ်လေး over the room; the room view stayed in overview, opened no card-focus zoom, and the card HTML overlay no longer covers the canvas.",
+      "artifact": null
+    },
+    {
+      "id": "scratch-dialog",
+      "observed": "Inside the dialog, the five topic chips, graphite heart and draft label render; a synthetic pointer drag cleared the coating and revealed the heart-shaped draft letter with its 'အသစ်ရေးထားသော မူကြမ်း' label and status message. Closing returned focus to the page body with no dialog left open.",
+      "artifact": null
+    },
+    {
+      "id": "tap-puzzle",
+      "observed": "A direct canvas tap on the wall painting opened the dialog titled နံရံက ပဟေဠိ. Nine tray pieces were placed into nine slots over 3×3; the counter, live status and completion panel ('တစ်စစ်ဆက်ရင်း တို့ပုံလေး ပြန်ဖြစ်လာပြီ။') appeared with the return-to-room button.",
+      "artifact": null
+    },
+    {
+      "id": "tap-music",
+      "observed": "A direct canvas tap on the music box table opened the dialog titled Our soundtrack. The embedded YouTube player reports 'Video unavailable' in headless Chrome; real playback is still unverified.",
+      "artifact": null
+    },
+    {
+      "id": "keyboard-row",
+      "observed": "With focus outside the room, the labelled row computes opacity 0; focusing its first button switches it to opacity 1 (focus-within), matching the 'appears only when keyboard focus enters' behaviour.",
+      "artifact": null
+    },
+    {
+      "id": "source-review",
+      "observed": "src/book-room.js registers 10 clickable meshes tagged scratch, puzzle or music. The scratch dialog, puzzle dialog and soundtrack dialog live in BookApp and open from BookApp.openRoomObject. The old in-room CSS3D scratch overlay and card-focus camera were removed, so the shelf card is a plain textured card in the room. The jigsaw keeps 3×3/4×4, fixed story photo, no localStorage solved flag.",
+      "artifact": null
+    }
+  ],
+  "notVerified": [
+    "Rendered appearance at phone widths in this pass (covered at 390x844 by ../room-tap-navigation/visual-evidence.json)",
+    "Hover cursor changes on the WebGL canvas",
+    "Jigsaw pointer drag-and-drop and keyboard play in a live pointer session (click-select placement was exercised)",
+    "Background YouTube playback from the music box",
+    "Physical touch, screen-reader output and OS reduced-motion emulation"
+  ]
+}

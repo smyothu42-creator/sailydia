@@ -1,0 +1,364 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Fixed tabletop book, first-person walk and automatic opening, watercolor room guided by the supplied moodboard",
+  "platform": "web",
+  "comparison": "existing-system",
+  "reference": {
+    "path": "/Users/saimyothu/Downloads/Mood board.png",
+    "role": "User-supplied visual direction, not an exact room layout"
+  },
+  "sources": [
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/ThreeBookView.jsx",
+      "sha256": "89a10dbaaf48a80419cde1e56cca0c1d2e2d8a2637473ff9f649cb14fe7ecae9"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/BookApp.jsx",
+      "sha256": "e810602ffadfcc874edfec03157a1c9a5462c9541d75de4c18d6c27aadaa674f"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book.css",
+      "sha256": "a6038a7e02da955ae56a96d7f3e969a983fe35aba8ed9d206cf2c19f7e6fc473"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book-room.js",
+      "sha256": "f0986a45db4593f4faa2dd102cca9ae15369e30569801d34dd6e427e14771b66"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book-pov.js",
+      "sha256": "fe02ac2a89e7e53fa471f891ef1ee80e774358f161ac6beb7824a92c78cf1f57"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/public/illustrations/garden-gate.webp",
+      "sha256": "351031f23b829ce8e9809fade53ce37c85a1ee19c541d549719374201fbeba1c"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-entry",
+      "kind": "motion"
+    },
+    {
+      "id": "mobile-entry",
+      "kind": "motion"
+    },
+    {
+      "id": "skip-entry",
+      "kind": "motion"
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "photo-reader",
+      "kind": "interaction"
+    },
+    {
+      "id": "page-corner",
+      "kind": "interaction"
+    },
+    {
+      "id": "letter-reader",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-entry",
+      "kind": "motion",
+      "status": "pass",
+      "state": "Root URL → desk approach → automatic book opening",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Open root URL and reload",
+        "Wait for scene",
+        "Allow approach to complete",
+        "Capture sequential live frames through the opened book",
+        "Inspect sampled frames and final reading state"
+      ],
+      "observed": "149 live browser screenshots sampled. Arrival reaches 1, then cover reaches 1 and #book/opening. Fixed tabletop and book boards remain grounded. Watercolor washes, drawn edges and local garden window are visible.",
+      "artifacts": [
+        {
+          "path": "desktop-pov.mp4",
+          "kind": "video",
+          "sha256": "4e650208c9bb0f0a93a1e25995381f7b757d3900a3a2796b6b9c89ae13b72e32"
+        },
+        {
+          "path": "desktop-contact.jpg",
+          "kind": "image",
+          "sha256": "c91bb5a2be283edd45de64b2a0308e52cef0316e016251eda640e8c56be6fcfa"
+        }
+      ]
+    },
+    {
+      "id": "mobile-entry",
+      "kind": "motion",
+      "status": "pass",
+      "state": "Root URL → desk approach → automatic book opening",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Open root URL and reload",
+        "Wait for scene",
+        "Allow approach to complete",
+        "Capture sequential live frames through the opened book",
+        "Inspect sampled frames and final reading state"
+      ],
+      "observed": "39 live browser screenshots sampled. Arrival reaches 1, then cover reaches 1 and #book/opening. Fixed tabletop and book boards remain grounded. Watercolor washes, drawn edges and local garden window are visible.",
+      "artifacts": [
+        {
+          "path": "mobile-pov.mp4",
+          "kind": "video",
+          "sha256": "1d4cd914b5f0ed8fa149a13b00a7b1adcd7ecb2703cf2fd8d22ce0aed9e819e8"
+        },
+        {
+          "path": "mobile-contact.jpg",
+          "kind": "image",
+          "sha256": "7322dadf037cc713a3506597c2603843236ccd3549319d683aa95395cd2ad4bd"
+        }
+      ]
+    },
+    {
+      "id": "skip-entry",
+      "kind": "motion",
+      "status": "pass",
+      "state": "Skip approach → automatic opening",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Open root URL and reload",
+        "Wait for scene",
+        "Click skip button",
+        "Capture sequential live frames through the opened book",
+        "Inspect sampled frames and final reading state"
+      ],
+      "observed": "Skip immediately completes the approach; opening finishes in the sampled sequence. Measured click-to-settle was 1163ms, including the cover animation.",
+      "artifacts": [
+        {
+          "path": "skip-pov.mp4",
+          "kind": "video",
+          "sha256": "3e5910e6342ef14db3fce57c76d56528c9249b1179781d94dda95533c2940d14"
+        },
+        {
+          "path": "skip-contact.jpg",
+          "kind": "image",
+          "sha256": "3da72b1fa7c1c4f0bafcdd25879ad159d70ec055ab1c07c531b43900d73f93bc"
+        }
+      ]
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-reading",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Finish entry",
+        "Inspect both pages and fixed tabletop"
+      ],
+      "observed": "Two readable pages rest on the painted table with visible contact shadow. Navigation sits below the page area.",
+      "artifacts": [
+        {
+          "path": "desktop-reading.png",
+          "kind": "image",
+          "sha256": "3113ea29128aebca838dcfc2acea612ed0948786b06d0f2fee8773ca93a3c052"
+        }
+      ]
+    },
+    {
+      "id": "mobile-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-reading",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Finish entry at narrow viewport",
+        "Inspect dedication and controls"
+      ],
+      "observed": "One readable page on the table; controls remain available below it.",
+      "artifacts": [
+        {
+          "path": "mobile-reading.png",
+          "kind": "image",
+          "sha256": "f33d630ceb5e9dcecdeb0959b17f500ae1775f78322d9c0744e70866c01b8a7a"
+        }
+      ]
+    },
+    {
+      "id": "desktop-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Drag exposed table",
+        "Reset camera",
+        "Turn to year-1"
+      ],
+      "observed": "Bounded reader-side viewpoint changes; the book and table retain their world positions. Reset and page navigation work.",
+      "artifacts": [
+        {
+          "path": "desktop-pov-drag.png",
+          "kind": "image",
+          "sha256": "3a8bed04cee1e35b55c350ee3e2f7c9dcb1b2007ebd107d36a4f4127201be07e"
+        }
+      ]
+    },
+    {
+      "id": "mobile-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Open year-1",
+        "Drag exposed table"
+      ],
+      "observed": "Bounded viewpoint change keeps the table under the book.",
+      "artifacts": [
+        {
+          "path": "mobile-pov-drag.png",
+          "kind": "image",
+          "sha256": "810a05c6f6416aeefb06191e25b509f8305c12bc1acb350a71d8ef3bb09345cb"
+        }
+      ]
+    },
+    {
+      "id": "photo-reader",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "photo-reader",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Open opening page 2",
+        "Click photo",
+        "Close dialog"
+      ],
+      "observed": "Photo dialog opens and returns focus to the photo button.",
+      "artifacts": [
+        {
+          "path": "mobile-photo-dialog.png",
+          "kind": "image",
+          "sha256": "17749b5e4c5b14c70c9aaf2290c1298ce826c13892dc79864183339065a4bd44"
+        }
+      ]
+    },
+    {
+      "id": "page-corner",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "page-corner",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Open page 2",
+        "Drag lower-right corner left"
+      ],
+      "observed": "Corner drag reaches year-1 and does not become a POV drag.",
+      "artifacts": [
+        {
+          "path": "mobile-corner-turn.png",
+          "kind": "image",
+          "sha256": "8f9957d3c76b26993446c5748928cb9bd01c5aeaf59707cfd465f48d7e156853"
+        }
+      ]
+    },
+    {
+      "id": "letter-reader",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "letter-reader",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Choose a supplied letter on year-1",
+        "Read full text",
+        "Close reader"
+      ],
+      "observed": "Full original letter opens and closes; supplied content remains unchanged.",
+      "artifacts": [
+        {
+          "path": "mobile-letter-reader.png",
+          "kind": "image",
+          "sha256": "2fae548986dc21170f702c9c2422e25ee0839e3b68f0b61df355dc48aeaa55d7"
+        }
+      ]
+    }
+  ],
+  "consoleErrors": [],
+  "unresolved": [],
+  "limitations": [
+    "Physical touch/pinch, OS reduced-motion emulation and screen-reader output were not exercised.",
+    "Browser viewport override requested 390x844; effective CSS viewport was 433x938 under browser zoom. Override was reset.",
+    "Video previews assemble live screenshot samples at recorded intervals; no sustained 60fps claim or exact image-match claim is made.",
+    "Reduced-motion immediate arrival is implemented and the pure POV trajectory is tested; the OS setting was not emulated."
+  ],
+  "implementation": {
+    "deskTopY": -0.075,
+    "bookLowerBoardY": -0.07,
+    "bookRightAssemblyX": 0,
+    "coverHingeX": -2.24,
+    "approachDurationMs": 3000,
+    "windowAsset": "/illustrations/garden-gate.webp",
+    "externalUploads": 0
+  }
+}

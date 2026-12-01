@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Persistent startup soundtrack, compact controls, playback-linked gramophone record",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../../../src/BackgroundSoundtrack.jsx",
+      "sha256": "4981f675279c6a1bcdbaa0b0c1b4fec73d4cf3bdcf8e39a0c0642efc5bf0d9c0"
+    },
+    {
+      "path": "../../../src/background-soundtrack.css",
+      "sha256": "96ebca553e58c30d77d15d1cf92ba1066026fe3e8ac7b4f217c45568452a1dce"
+    },
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "5e87a21c8c37e4b956e0e6f41d791b76e15b1e59c6167191fa3a1abc422c7e5f"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "a872afb001da611ae3f6d180d83dbb0382ccc705cc04eae34a2930dc9ca85c9d"
+    },
+    {
+      "path": "../../../src/book-room.js",
+      "sha256": "85e31611f49dbf22ee8d6ea70d5360ae44ea66d0087940158160bd6beaaee2c4"
+    },
+    {
+      "path": "../../../src/melodies.js",
+      "sha256": "a8fe63639e25ffe70067a83e3ec9756c28c95a4cf8a75b5b7fc185d92f6e90e0"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "70732ceaceed0e911fb335a86a21edf6d6a45c8ddf0af950394fa4fef213b694"
+    },
+    {
+      "path": "../../../src/story.css",
+      "sha256": "88546a8def3ac52256b1bd9ba63fdcee8feb8f19c1c88b65cf9fbb81592124bd"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-controls",
+      "kind": "visual"
+    },
+    {
+      "id": "phone-controls",
+      "kind": "visual"
+    },
+    {
+      "id": "playback-integration",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-controls",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Full app HTML fallback with local background playback",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome, GPU disabled, autoplay permitted",
+        "width": 1440,
+        "height": 900
+      },
+      "observed": "Compact corner controls retain the existing paper colors. No soundtrack modal opens. Full scene WebGL was unavailable in this browser mode.",
+      "artifacts": [
+        {
+          "path": "full-app-desktop.png",
+          "kind": "image",
+          "sha256": "33224e9586f3007b4c6552953773f974962cb1009cc14c13c305a7884daebd61"
+        }
+      ]
+    },
+    {
+      "id": "phone-controls",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Full app HTML fallback; compact soundtrack controls",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome",
+        "width": 390,
+        "height": 844
+      },
+      "observed": "The bar fits within the viewport above the lower book hint with no horizontal overflow. Expanded component panel measured left 10, right 282, top 236, bottom 727.",
+      "artifacts": [
+        {
+          "path": "full-app-phone.png",
+          "kind": "image",
+          "sha256": "ec389c56695384cb9af783499f7f9d2624ca29552a468cb0b1926d2428a3431f"
+        },
+        {
+          "path": "phone-local-playing.png",
+          "kind": "image",
+          "sha256": "d23dacbdbbb6769c4561c31610b2e97f5bf4fcc7cf3164ed0a785cfb9c52e7dc"
+        }
+      ]
+    },
+    {
+      "id": "playback-integration",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Isolated actual React component, simulated YouTube provider events, real local WAV playback",
+      "environment": {
+        "kind": "browser",
+        "name": "Headless Chrome; autoplay explicitly allowed",
+        "width": 390,
+        "height": 844
+      },
+      "steps": [
+        "Load actual component: startup calls YouTube play without opening a modal.",
+        "Send simulated PLAYING, PAUSED, autoplay-blocked and error events; confirm reported state.",
+        "Choose Perfect: confirm loadVideoById selects 2Vv-BfVoq4g.",
+        "YouTube failure switches to local original melody; local media currentTime advances.",
+        "Press local Play while already playing; reported playback remains true.",
+        "Collapse controls; audio remains unpaused and currentTime continues advancing."
+      ],
+      "observed": "Provider event wiring and persistent local playback passed. YouTube streaming itself did not succeed: real embed displayed unavailable, then real local playback started automatically. No speaker output or physical device audio was verified.",
+      "artifacts": [
+        {
+          "path": "phone-local-playing.png",
+          "kind": "image",
+          "sha256": "d23dacbdbbb6769c4561c31610b2e97f5bf4fcc7cf3164ed0a785cfb9c52e7dc"
+        },
+        {
+          "path": "phone-compact.png",
+          "kind": "image",
+          "sha256": "be788a33f1d03ae791c9c29d979a3118323a906890f1bdae5bbfd0c3d1445c11"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Real YouTube streaming returned video unavailable. Automatic local fallback was exercised with autoplay explicitly permitted; first-gesture policy varies by browser.",
+    "Full WebGL room animation could not be visually verified: the software renderer stalled, and the final full-app screenshots use the HTML fallback. Actual Three.js record rotation, stop, and reduced-motion behavior were measured separately.",
+    "Physical touch, screen reader output and audible speaker output were not exercised."
+  ],
+  "runtimeChecks": [
+    {
+      "id": "record-object",
+      "kind": "runtime",
+      "status": "pass",
+      "steps": [
+        "Instantiate the actual createBookRoom with a Three.js scene in a foreground test tab.",
+        "Set music playing, measure platter rotation after 1.5 seconds.",
+        "Pause and measure again after 600ms.",
+        "Enable reduced motion, request playback, measure again."
+      ],
+      "observed": "The actual record rotated to 5.235 radians, remained at 5.235 after pause, and remained still for reduced motion. This verifies object behavior without a rendered scene. Earlier zero-angle sample in checks.json was from a background tab; the foreground record-check.json supersedes it.",
+      "artifacts": [
+        {
+          "path": "record-check.json",
+          "kind": "data",
+          "sha256": "ec4da1ddce4356fb7d28564418f35cb9bb452c70796af6d5bb20e2034b9565bf"
+        }
+      ]
+    }
+  ],
+  "runtimeEvidence": [
+    {
+      "path": "checks.json",
+      "kind": "data",
+      "sha256": "89e455f7dda080b41bf68a99d435ad3bba4cf0ff8f27cf5a74d8627402adc30a"
+    }
+  ],
+  "integrityValidation": "Media and source hashes checked. Overall visual completion remains blocked by the unresolved full WebGL motion verification; this receipt does not claim a full visual pass."
+}

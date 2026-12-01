@@ -1,0 +1,11 @@
+{
+  "scope": "YouTube volume and explicit sound recovery",
+  "checks": [
+    "Chrome reported Audio playing; embedded Perfect exposed Mute, not Unmute",
+    "System Settings showed built-in speakers selected, output 50%, mute off; no OS setting changed",
+    "In-app browser: muting Perfect changed app to silent with playback indicator stopped",
+    "Sound recovery button restored 70%, unmuted Perfect; video time 29.636513 and paused false",
+    "Just the Two of Us selected and played unmuted at time 7.333639"
+  ],
+  "limitations": ["Physical speaker output has not been recorded or independently heard; original cause remains unconfirmed"]
+}

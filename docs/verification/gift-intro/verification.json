@@ -1,0 +1,63 @@
+{
+  "scope": "Personal gift intro replacing the old three-second auto-dismiss card",
+  "reference": {
+    "url": "https://www.pinterest.com/pin/1126462925582504289/",
+    "observed": "Reviewed the public video: quiet initial click screen, then local-style personal photo slideshow, together-time counter, music and an affectionate message. Adopted the one-tap surprise and personal content; adapted styling to the paper/watercolor app. The public MP4 was viewed in-browser without downloading or embedding it."
+  },
+  "checks": [
+    "Heart-sealed envelope waits for explicit opening; no timed dismissal",
+    "One click reveals three local photos without stretching, 1461 confirmed elapsed days at verification date, personal welcome and entry button",
+    "Optional local music was initially paused; explicit Play resolved, toggled state and Stop paused it",
+    "Entry and Escape dismiss intro, release background inertness and allow room interaction",
+    "Tab and Shift+Tab cycle between intro controls without reaching the background",
+    "Phone 433x938 CSS viewport shows sealed/revealed states without scrolling; desktop 1422x800 reveal also fits after size adjustment",
+    "Normal return visit skips the completed v2 intro; ?intro replays it",
+    "Browser error log empty; viewport override reset"
+  ],
+  "sources": [
+    {
+      "path": "src/GiftIntro.jsx",
+      "sha256": "6021452fb8cf0e5f0885c1ab0382a8161d3e6d9d5ec81eb1e52897753ecc3339"
+    },
+    {
+      "path": "src/gift-intro.css",
+      "sha256": "304a167939f866d5ab905f69eaceb1ef32b842ac6a6d4525f361ad78f3e9233a"
+    },
+    {
+      "path": "src/BookApp.jsx",
+      "sha256": "a1143a03ba01ff9cc9938cf05c33bf8c4893313f68c3cd65812c85dc2e9950bb"
+    },
+    {
+      "path": "src/book.css",
+      "sha256": "5c15b5b9b902ce6d7d0fd57563923f9291f467ee1c274fe42d6c3a02a54d6564"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "docs/verification/gift-intro/desktop-revealed.png",
+      "sha256": "ce2c7e566cecc5a8e9bd624b0f93493ac805d1882a38a3e9079b4932fbb1ac1b"
+    },
+    {
+      "path": "docs/verification/gift-intro/desktop-sealed.png",
+      "sha256": "a1babd0c60da752d9a57feee729bf64734215c506a9c78cf3d1d6e6c2a956ede"
+    },
+    {
+      "path": "docs/verification/gift-intro/phone-revealed.png",
+      "sha256": "93b60d2cfe29e140f1ea26429aae06ead1b0162c3aac372c5ce16b5bdb4439b8"
+    },
+    {
+      "path": "docs/verification/gift-intro/phone-sealed.png",
+      "sha256": "e8a364a78874a22c47523dea7c64e8ccfb83177e729fc1000d3ecdde73260bb0"
+    }
+  ],
+  "validation": [
+    "31 automated tests passed",
+    "Production build succeeded with isolated outDir /private/tmp/anniversary-gift-intro-build after a concurrent writer collided with the shared dist directory"
+  ],
+  "limitations": [
+    "Physical touch and screen-reader speech not exercised",
+    "Reduced-motion behavior implemented but OS setting not emulated",
+    "Playback start/stop verified through media state; listening quality not assessed",
+    "No frame-timed motion recording or public deployment performed"
+  ]
+}

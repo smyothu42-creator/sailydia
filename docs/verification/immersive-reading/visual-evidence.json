@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Larger physical book, immediate reading entry and responsive single-page depth",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "src/book.css",
+      "sha256": "fc79c849a5c2d51becce857a1e2ed5dcb7561e3892dc0c1d31c1d21f9d657f0a"
+    },
+    {
+      "path": "src/book-config.js",
+      "sha256": "e24a92357b366d875e53bb0cafec8f494818a1f13b0361c7efae0bde94fb043c"
+    },
+    {
+      "path": "src/ThreeBookView.jsx",
+      "sha256": "c020ef20c212e0c1a4ab3ba8502abb509a5a2e4f71781b90b0abc7ebd3d218a7"
+    }
+  ],
+  "comparison": "existing-system",
+  "baseline": "before.png",
+  "requiredChecks": [
+    {
+      "id": "desktop",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-photo-page",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop",
+      "status": "pass",
+      "kind": "interaction",
+      "state": "Opening spread fills more of the scene, with near-overhead paper, legible content and compact chrome. Next reaches year-1 and ArrowLeft returns to opening.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1231,
+        "height": 769
+      },
+      "observed": "Opening spread fills more of the scene, with near-overhead paper, legible content and compact chrome. Next reaches year-1 and ArrowLeft returns to opening.",
+      "steps": [
+        "Open root URL without a hash",
+        "Click Next book spread",
+        "Press ArrowLeft on year heading"
+      ],
+      "artifacts": [
+        {
+          "path": "desktop.png",
+          "sha256": "a59b4e2c85a1860afa1f7b7e86c986b08f03a1b5ccd4252b7a73a4790a257a39",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "status": "pass",
+      "kind": "interaction",
+      "state": "Tall single sheet fits phone width and uses more height. Live text retains natural proportions.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 333,
+        "height": 721
+      },
+      "observed": "Tall single sheet fits phone width and uses more height. Live text retains natural proportions.",
+      "steps": [
+        "Reload opening",
+        "Inspect dedication page"
+      ],
+      "artifacts": [
+        {
+          "path": "mobile.png",
+          "sha256": "ab6796b3b8ba2610a0869c6b5c9d0697f9cd745256c441e7d1fc8ed3b44e83c7",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "mobile-photo-page",
+      "status": "pass",
+      "kind": "interaction",
+      "state": "Next shows opening page 2 with both photos and the letter pocket. Header closes cover; cover button returns to reading.",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 333,
+        "height": 721
+      },
+      "observed": "Next shows opening page 2 with both photos and the letter pocket. Header closes cover; cover button returns to reading.",
+      "steps": [
+        "Click Next book spread",
+        "Click title to close cover",
+        "Click cover to reopen"
+      ],
+      "artifacts": [
+        {
+          "path": "mobile-photo-page.png",
+          "sha256": "cf20e777c23d7c0d0066177bf8d05da29cff3a11fda2cc563c5ff3ffa0424085",
+          "kind": "image"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "Viewport override requested 1440x900 and 390x844; effective innerWidth/innerHeight were 1231x769 and 333x721 under current browser zoom.",
+    "Physical touchscreen, screen-reader output and reduced-motion emulation were not exercised. Stills do not verify motion timing."
+  ],
+  "consoleErrors": []
+}

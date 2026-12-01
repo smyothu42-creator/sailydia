@@ -1,0 +1,65 @@
+{
+  "scope": "day-night",
+  "checks": [
+    "Day and night switch changes room, window moon/stars, paintings and projected pages",
+    "Physical tabletop love-note card removed",
+    "Exact requested quote appears centered after switch and disappears after 3.6 seconds; DOM absence checked",
+    "Desk lamp independently toggled at night",
+    "Desktop and narrow 433x938 CSS viewport inspected; override reset"
+  ],
+  "sources": [
+    {
+      "path": "src/ThreeBookView.jsx",
+      "sha256": "2dce03db99d89ffd200e2d27815490700086cafb3b69783a5314c9c24ab0065a"
+    },
+    {
+      "path": "src/book-room.js",
+      "sha256": "f2c538cb7a63bb264281438fb94fbe8fbfda55f547de8a849ffe75d78d471299"
+    },
+    {
+      "path": "src/book.css",
+      "sha256": "31f9ed50e021d4cde12606b610e15f8316d7ac709b51c7f6337327c065f2fbbe"
+    },
+    {
+      "path": "src/BookApp.jsx",
+      "sha256": "b01a8a767c249eefe3bcdf472293606628756efa87fd8d0a89da612c3de09ede"
+    },
+    {
+      "path": "src/JigsawPuzzle.jsx",
+      "sha256": "3484d2a84637b95c36714efdb98150793254b09a89fc0344bb5fd72ec7e22b01"
+    },
+    {
+      "path": "src/PuzzlePhotoPicker.jsx",
+      "sha256": "d33ddac8c967f04f02c1e7bde6c24963337651a5eed149ea19b299c2f217c327"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "day.png",
+      "sha256": "06f5cc9b56e7400745c38dc5f27127ae4eef1c624c41928f0dd77d39a9b98425"
+    },
+    {
+      "path": "message-day-transition.png",
+      "sha256": "f3de8f9ecab5058fa61e323ac914bbd954ad7514b459b564ca5b5bf3ab5b77e6"
+    },
+    {
+      "path": "message-night-transition.png",
+      "sha256": "2cb89555e353e7aea8cc1c77a0f440cd7a98dd6c9d99a0aa760184a87ade2091"
+    },
+    {
+      "path": "mobile-message.png",
+      "sha256": "d7939baa256030d9ca42ed9fefd7d369b94076a56c01de69ef8d6120273d16fb"
+    },
+    {
+      "path": "night-lamp-on.png",
+      "sha256": "feed7c8a641ee0671dfc201061a7d16d27a0b3bcaecf9b7548ee544ae324442c"
+    },
+    {
+      "path": "night.png",
+      "sha256": "59486a34a490454e06b8562324bc83d5afe66c9cfc199a5d36d69a20cc525b5f"
+    }
+  ],
+  "limitations": [
+    "Physical touch and screen-reader speech not exercised; reduced-motion support implemented but OS preference not emulated."
+  ]
+}

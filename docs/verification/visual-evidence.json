@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Local anniversary concept demo. Target 1487x1058, actual desktop CSS viewport 1486x1058; capture rasters differ due browser scale. No pixel-perfect claim.",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "../../src/main.jsx",
+      "sha256": "e8c0cb0cc1d58039e10102b419e96929bfe9e39153530f909ee3d74e28a6848c"
+    },
+    {
+      "path": "../../src/styles.css",
+      "sha256": "ad0825f6233aa6fe01cdeb3a3b8c376e5c61aae1ae0884e0aca27519d270e05a"
+    },
+    {
+      "path": "../../src/data.js",
+      "sha256": "2f0bf86da83261ba55a23c23f3fab37fdd7e728465482acf56fd6e34b5e236bb"
+    },
+    {
+      "path": "../../index.html",
+      "sha256": "c25df12d2732b0c2093a5e550558f2ced94027ac59468e152b91d5448ff4eab4"
+    },
+    {
+      "path": "../../public/sample-landscape.png",
+      "sha256": "ccbe84892c7a01faad3beadbd1eb80a84218a1c8985d5be7a1d6d69c949d444e"
+    },
+    {
+      "path": "../../public/demo-melody.wav",
+      "sha256": "d6e15110b897d434f52ba78016638ea56dcbca25660e963cc970c2cce172cc1a"
+    },
+    {
+      "path": "../../package.json",
+      "sha256": "15dc1f0765ac1e529c561d37604ce6ff6cc317e4075c9b599577a028ef5ee7ae"
+    },
+    {
+      "path": "../../package-lock.json",
+      "sha256": "ea35f7cd74ce60239664bed19d525aa98dd29a63b015b25d3c4f1e489fd9f43d"
+    },
+    {
+      "path": "../../vite.config.js",
+      "sha256": "0ea84b4e2909b04e4c1cb1b92392a9f85bcb46605472763b15935d3498ba8ed3"
+    }
+  ],
+  "comparison": "target",
+  "target": {
+    "path": "../design/ui-target.png",
+    "kind": "image",
+    "sha256": "4c83404479a1ab0df597b69035c18f44715b5d714373d393566fdeaa9ce2e96d"
+  },
+  "requiredChecks": [
+    {
+      "id": "desktop",
+      "kind": "visual"
+    },
+    {
+      "id": "mobile",
+      "kind": "visual"
+    },
+    {
+      "id": "letter",
+      "kind": "interaction"
+    },
+    {
+      "id": "functional",
+      "kind": "interaction"
+    },
+    {
+      "id": "file-io",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Initial demo, all sections",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app Chromium",
+        "width": 1486,
+        "height": 1058
+      },
+      "observed": "Inspected initial composition and full page. All five memories, three letters, map, quiz, plans and soundtrack render. No horizontal overflow or broken images. Full capture raster 1651x5856; home raster 1652x1175. Target hierarchy broadly retained; not a 1:1 visual match.",
+      "artifacts": [
+        {
+          "path": "desktop-home.jpg",
+          "kind": "image",
+          "sha256": "404f9aeca947bf6d6be5bf9ce985b8faa8a535385f3bd13a5629577c32d3a43a"
+        },
+        {
+          "path": "desktop-full.jpg",
+          "kind": "image",
+          "sha256": "1d6108ccc82a6b5baf9d55fe8c5d4f6b5a372e4eec314a7aca7920a9b12bae25"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Initial demo and all sections",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app Chromium",
+        "width": 390,
+        "height": 844
+      },
+      "observed": "Inspected stacked opening, scrollable navigation, one-column memories/letters, destination list, quiz/plans and audio. No page horizontal overflow. Home raster 433x938; full raster 433x7652. Some transient scrolled viewport captures had blank compositor areas; full-page captures were inspected instead.",
+      "artifacts": [
+        {
+          "path": "mobile-home.jpg",
+          "kind": "image",
+          "sha256": "c42eb407e8a123c3d448fe6aeb79f6b7a77933fe2f068a7c1c437ee998e9a205"
+        },
+        {
+          "path": "mobile-full.jpg",
+          "kind": "image",
+          "sha256": "deaafd160feb102ddd2457f9b7ac10dcdea64d10984faeaab0f0cf50a22b70ed"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Open main letter at mobile size, then close",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app Chromium",
+        "width": 390,
+        "height": 844
+      },
+      "steps": [
+        "Open envelope",
+        "Inspect readable letter dialog",
+        "Close with Keep exploring",
+        "On desktop open again and press Escape",
+        "Read focused element: Open your letter"
+      ],
+      "observed": "Dialog content and close control visible. Escape dismissed dialog and returned focus to trigger.",
+      "artifacts": [
+        {
+          "path": "mobile-letter.jpg",
+          "kind": "image",
+          "sha256": "353fa9ff68a894f3d36748b7fd2d01eb30853a538fb45940c179a635aaa25368"
+        }
+      ]
+    },
+    {
+      "id": "functional",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Smoke tests followed by restored sample content",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app Chromium",
+        "width": 1486,
+        "height": 1058
+      },
+      "steps": [
+        "Places filter -> one memory; restore All",
+        "Open first Open When note; close -> Read again",
+        "Open world destination -> matching memory",
+        "Quiz: wrong answer -> feedback; next; skip; correct answer; finish -> 1/3; restart -> Question 1",
+        "Plan: empty submission -> aria-invalid; type sample -> add; check; remove test plan",
+        "Creator: empty recipient -> native validation message; correction -> save",
+        "Date: input event fix; 2024-11-29 -> 730 days and Today is your day; reload -> persisted; clear test date and restore sample name",
+        "Audio: Space -> playing, currentTime advanced, readyState 4, duration 12; Space -> paused"
+      ],
+      "observed": "Important local interactions responded correctly; QA name/date/plan were restored afterward. Browser error/warning log query returned an empty list. Screenshots show the resulting demo, not every intermediate test state.",
+      "artifacts": [
+        {
+          "path": "desktop-full.jpg",
+          "kind": "image",
+          "sha256": "1d6108ccc82a6b5baf9d55fe8c5d4f6b5a372e4eec314a7aca7920a9b12bae25"
+        }
+      ]
+    },
+    {
+      "id": "file-io",
+      "kind": "interaction",
+      "status": "blocked",
+      "state": "Native download/upload round-trip",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app Chromium",
+        "width": 1486,
+        "height": 1058
+      },
+      "steps": [
+        "Opened backup controls",
+        "Download-event waiter lost its browser connection",
+        "Reconnected and clicked Export backup directly",
+        "No matching backup found in the normal Downloads directory"
+      ],
+      "observed": "Schema round-trip/rejection is unit-tested, but actual browser download, import chooser, image/audio file selection and browser import error-recovery have not been verified. No success claim for these checks.",
+      "artifacts": [
+        {
+          "path": "desktop-home.jpg",
+          "kind": "image",
+          "sha256": "404f9aeca947bf6d6be5bf9ce985b8faa8a535385f3bd13a5629577c32d3a43a"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Native download/upload and browser import recovery unverified after browser tool disconnection.",
+    "Reduced-motion CSS implemented; physical-device and motion/video verification not performed.",
+    "The implementation is an adaptation of the generated composition, not an exact texture/typography/spacing match."
+  ],
+  "supersededBy": "room/visual-evidence.json",
+  "historical": true
+}

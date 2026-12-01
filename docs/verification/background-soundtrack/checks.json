@@ -1,0 +1,61 @@
+{
+  "real": {
+    "player": true,
+    "src": "https://www.youtube.com/embed/KYwA5k00p2I?autoplay=1&playsinline=1&rel=0&origin=http%3A%2F%2F127.0.0.1%3A5173&enablejsapi=1&widgetid=1&forigin=http%3A%2F%2F127.0.0.1%3A5173%2F__soundtrack-check.html&aoriginsup=1&vf=6",
+    "state": "playing",
+    "audioPaused": false,
+    "audioTime": 3.441111,
+    "title": "Ⅱ♫တီးလုံး ၁ · နေ့ခင်း⌃",
+    "dialog": false
+  },
+  "startup": {
+    "plays": 2,
+    "state": "loading",
+    "dialog": false
+  },
+  "started": {
+    "state": "playing",
+    "room": "true"
+  },
+  "paused": {
+    "state": "paused",
+    "room": "false",
+    "pauses": 1
+  },
+  "switched": {
+    "video": "2Vv-BfVoq4g",
+    "title": "▶♫Perfect⌄"
+  },
+  "blocked": "blocked",
+  "error": {
+    "state": "playing",
+    "room": "true"
+  },
+  "bounds": {
+    "left": 10,
+    "right": 282,
+    "top": 236.328125,
+    "bottom": 727,
+    "overflow": false
+  },
+  "local": {
+    "paused": false,
+    "time": 2.862298,
+    "state": "playing",
+    "room": "true"
+  },
+  "persisted": {
+    "time": 3.434875,
+    "paused": false,
+    "panel": "background-soundtrack "
+  },
+  "reduced": "none",
+  "record": {
+    "recordCount": 1,
+    "angle": 0,
+    "stoppedAngle": 0,
+    "pausedAngle": 0,
+    "reducedAngle": 0
+  },
+  "errors": []
+}

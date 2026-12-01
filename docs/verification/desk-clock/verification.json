@@ -1,0 +1,33 @@
+{
+  "scope": "Tabletop together-time clock",
+  "checks": [
+    "Physical clock selected by mouse from room",
+    "Days, calendar months and calendar years switch clock face",
+    "Keyboard Enter opens clock; Escape returns to room",
+    "Narrow viewport clock and controls visible; viewport reset afterward",
+    "27 automated tests passed; production build passed"
+  ],
+  "screenshots": [
+    {
+      "path": "room-clock.png",
+      "sha256": "744ed961352d149e0ba36ac8850846a72d4fc6f8854b1b7e4282a1bc441cb0a8"
+    },
+    {
+      "path": "desktop-days.png",
+      "sha256": "5f71bbd673f1828745b80094479667a40412c75434f4722e8b68e213ff2952b2"
+    },
+    {
+      "path": "desktop-months.png",
+      "sha256": "f8de4a4ce5309b0caa0aa86cfefc61beab5475dd0575fb5fda483567dc359837"
+    },
+    {
+      "path": "phone-years.png",
+      "sha256": "95d75705d257a7aa8856cb7436bbb9e75044a60045a02030a2c0864e3d8810a8"
+    }
+  ],
+  "limitations": [
+    "Physical touch and screen-reader speech not tested",
+    "Start date supplied without exact time; midnight in Asia/Yangon is the counting origin",
+    "Browser log includes a historical density ReferenceError from an older source revision; none observed from this clock implementation"
+  ]
+}

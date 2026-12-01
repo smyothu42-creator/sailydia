@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "scope": "Read-only Pinterest design inspiration for existing anniversary book",
+  "environment": "ChatGPT in-app browser, signed out, screenshot dimensions 1280x720",
+  "references": [
+    {
+      "url": "https://www.pinterest.com/pin/anniversary-scrapbook-in-2025--703756188336766/",
+      "observed": "Kraft double-page spread: letter/envelope and flower on left, two photos and blue envelope with pull-out card on right.",
+      "capture": "anniversary-scrapbook.jpg",
+      "sha256": "2190230cd30ca0d4b75d46b6a5e8a6dd298c7e98a85fc7889a512a8f2842eb5b"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/364791638587945075/",
+      "observed": "Layered lined/graph/kraft papers, handwritten letters and instant photographs.",
+      "capture": "handwritten-letters.jpg",
+      "sha256": "36c9156b7b99604e190e2c2d9ba049276a0682b68715987bac15abea97c351fc"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/handmade-anniversary-scrapbook--220817187973913706/",
+      "observed": "Black/red/pink ring-bound scrapbook, ribbon-tied paper packet and the caption how we started. Still image only; folding interaction was not tested.",
+      "capture": "interactive-scrapbook.jpg",
+      "sha256": "161ab3b7fd518470465eaf03168586d2dead9ce6c80b677007005cfd80f0bd64"
+    },
+    {
+      "url": "https://www.pinterest.com/pin/graphic-45-mon-amour-heritage-scrapbook-page--3377768451091384/",
+      "observed": "Sepia focal portrait, floral paper layers, ribbon and lace. Creator identity not established by saved pin caption.",
+      "capture": "vintage-layout.jpg",
+      "sha256": "94632a95f1629db83e069f9ae1eedd134f67256df59c24e4d73af19adfa0844e"
+    }
+  ],
+  "limitations": [
+    "Pinterest search presented a login modal; four direct public pins were accessible and visually inspected.",
+    "Still images establish appearance only, not interaction behavior or app features.",
+    "Original creators were not verified for every re-pinned image.",
+    "No account sign-in, pin/board save, personal upload, purchase, or app change occurred."
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Pinterest-inspired material and tactile interaction refinement within the existing physical 3D anniversary book; not a raster target or 1:1 claim",
+  "platform": "web",
+  "comparison": "existing-system",
+  "baseline": {
+    "environment": {
+      "width": 1422,
+      "height": 800
+    },
+    "artifacts": [
+      {
+        "path": "before-opening.jpg",
+        "kind": "image",
+        "sha256": "a0ab7e2ef97e011fc72e65897a81a4fb20a32e6cb5f234431e7954f986f78288"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "03586f96666733c7764145777987ffc40e9fb41095e67ce8e0e086136daac40c"
+    },
+    {
+      "path": "../../../src/Keepsakes.jsx",
+      "sha256": "e421762d271da217614a5fa77c592133135ca4533492581e2a7ad660cb678150"
+    },
+    {
+      "path": "../../../src/keepsakes.css",
+      "sha256": "6e07f8af9156e80e3f0c5d6e48d66fc608be1642a7b7007b2ee6f397199e7c36"
+    },
+    {
+      "path": "../../../src/LetterReader.jsx",
+      "sha256": "de1bedb8064740100e6f09c01dfa29f79c4a8d06b1ac67da96b82a447b19685f"
+    },
+    {
+      "path": "../../../src/book-reading.js",
+      "sha256": "3039602c076effb10a01244c11a6b9edaca9e3fdb958e6d2fb47476672b4f558"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "63a8231a4ab5fdde8274e557ae39599d6957ba501a26c460af1292826d87485a"
+    },
+    {
+      "path": "../../../src/story.css",
+      "sha256": "a257528dc850dbe3644ed1e361e0540e06bb18d19d630bb3ee59b94bae490bf1"
+    },
+    {
+      "path": "../../../src/components.jsx",
+      "sha256": "22cf56abab3aa22491f4b759233ef49336d0df063a98be0b1ac0ecb7484bc1d0"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "7716acd7775a4a3393bb2aad0e7c72a99be3e91f4d1dab316ece4e17c0e43505"
+    },
+    {
+      "path": "../../../src/story-content.json",
+      "sha256": "3ae753a82e9a8bf0cc921a44774306210d6d51aacd95940f2f1b5e9de746d83a"
+    },
+    {
+      "path": "../../../src/photo-library.js",
+      "sha256": "82db22a50ed44f8c2ecf661a24f775fb5183a1461d053307c4bb8fe849ae66b8"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-materials",
+      "kind": "interaction"
+    },
+    {
+      "id": "note-gesture",
+      "kind": "interaction"
+    },
+    {
+      "id": "ribbon-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-ribbon",
+      "kind": "interaction"
+    },
+    {
+      "id": "photo-access",
+      "kind": "interaction"
+    },
+    {
+      "id": "anniversary-entry",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-materials",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Opening kraft spread, mounted dedication sheet, two local photographs and closed blue pocket",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Loaded opening from existing running Vite server",
+        "Compared with before-opening at same measured viewport",
+        "Inspected final full viewport and close-up after fresh reload"
+      ],
+      "observed": "Existing plum Three.js book retained. The paper layers, photo corner mounts and blue pocket replace the plain opening treatment. Actual photos retain contain sizing. Fresh-load error log is empty. Document width equals viewport width.",
+      "artifacts": [
+        {
+          "path": "desktop-opening.jpg",
+          "kind": "image",
+          "sha256": "1ad575b5b3561af7443fb009fb16953df91a259326b9447ac5fe5c568aca6891"
+        },
+        {
+          "path": "book-detail.jpg",
+          "kind": "image",
+          "sha256": "8960ae6d6fe3fe630bde0adbd018c44f8790284e5d2069289e9e1e80fd9b8a7a"
+        }
+      ]
+    },
+    {
+      "id": "note-gesture",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Closed and pulled note states",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 390,
+        "height": 844
+      },
+      "steps": [
+        "Closed with ArrowDown",
+        "Dragged upward by 10px; aria-expanded stayed false",
+        "Dragged upward by 55px; aria-expanded became true",
+        "Opened the full letter from the pulled card",
+        "Pressed Escape and checked focus, route and expanded state"
+      ],
+      "observed": "Short drag cancels; sufficient upward drag reveals card. Reader closes to its invoking read button on #book/opening, keeping the note pulled. This used mouse/pointer input in a phone-sized browser, not a touchscreen.",
+      "artifacts": [
+        {
+          "path": "phone-opening.jpg",
+          "kind": "image",
+          "sha256": "472c4db3b359ed247515aba31062f2a5ad28307b8b0a82dc1827bdf1daf3da48"
+        },
+        {
+          "path": "phone-pulled-note.jpg",
+          "kind": "image",
+          "sha256": "74fed634cc58a96665db70cc0934f8dc96fbe81633acb8cfbeafb2246cdc81b1"
+        },
+        {
+          "path": "phone-reader.jpg",
+          "kind": "image",
+          "sha256": "a27066ca5ae42319a7a4b40406caa344aa77c3ae80e714c8baa291675e12c675"
+        }
+      ]
+    },
+    {
+      "id": "ribbon-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Ribbon-tied and unfolded authentic monthly letter",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 390,
+        "height": 844
+      },
+      "steps": [
+        "Navigated to Month 06",
+        "Pressed Space to unfold the original text",
+        "Pressed Space again to refold",
+        "Opened the direct reader without unfolding",
+        "Closed reader with Escape"
+      ],
+      "observed": "Native button supports keyboard toggling. Verbatim text is present when unfolded. Direct reading remains before the long text and fits the closed phone page after the targeted height correction. Long inline text scrolls inside its physical page.",
+      "artifacts": [
+        {
+          "path": "phone-ribbon.jpg",
+          "kind": "image",
+          "sha256": "53d94deda6d39d75516d212d1b808c84c8d8b706f7e0d739a31cef588f1e33ea"
+        },
+        {
+          "path": "phone-unfolded.jpg",
+          "kind": "image",
+          "sha256": "5132b1efe525339aa144248188f5eda5a454000d4b5795042a239106a46bab8b"
+        }
+      ]
+    },
+    {
+      "id": "desktop-ribbon",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Two paired folded letters on Month 06",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Opened paired monthly spread",
+        "Pressed Enter on left ribbon control",
+        "Inspected both closed and expanded states"
+      ],
+      "observed": "Both senders retain their own content and recipient. Click/Enter and direct reader paths work independently; no puzzle or date gate is added.",
+      "artifacts": [
+        {
+          "path": "desktop-ribbon.jpg",
+          "kind": "image",
+          "sha256": "3df63f841ad306834cb60fa545cc89f2eb633c9cce8bc919069baf9b632c84f1"
+        },
+        {
+          "path": "desktop-unfolded.jpg",
+          "kind": "image",
+          "sha256": "7e77e9747432335fcb31c203bd20a70a8d98457f4a80b32a5c7aa87ea7458e89"
+        }
+      ]
+    },
+    {
+      "id": "photo-access",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Photo mounts, full-image dialog and complete album entry",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Visited Year 01 photo spread",
+        "Opened photo-002 from its mounted frame",
+        "Checked completed image with natural dimensions 960 by 1280 and object-fit contain",
+        "Pressed Escape and verified focus returned to photo-002",
+        "Separately opened the 193-photo album from the narrow opening"
+      ],
+      "observed": "Year-page photo mounts are visible and still open full images with preserved proportions. Album showed 193 photographs and page 1 of 9. Provisional year-grouping note remains in the scrolling page.",
+      "artifacts": [
+        {
+          "path": "desktop-photo-spread.jpg",
+          "kind": "image",
+          "sha256": "f316d76087188deabbe2016506477cd807533079a05b8ba71aec3678efb2df74"
+        },
+        {
+          "path": "phone-album.jpg",
+          "kind": "image",
+          "sha256": "e21e542d95fe16e41f55ba33afdaf672623bfc19542c4912809a4836c3775050"
+        }
+      ]
+    },
+    {
+      "id": "anniversary-entry",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Anniversary pocket with explicit draft label and direct reading",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Navigated straight to anniversary",
+        "Opened note with ArrowUp",
+        "Confirmed draft label before opening",
+        "Opened direct anniversary reader on narrow viewport",
+        "Confirmed draft label inside reader",
+        "Closed with Escape to same spread"
+      ],
+      "observed": "Reuses the pull-out pocket. User can read immediately through the direct button. The new draft stays distinguished from all 64 historical letters. Phone entry and return were also exercised at 390 by 844.",
+      "artifacts": [
+        {
+          "path": "desktop-anniversary.jpg",
+          "kind": "image",
+          "sha256": "ff5345ea1800be68a849134b9044dc19aaa9fb9dcbe38cbec437d85bb58ad155"
+        }
+      ]
+    }
+  ],
+  "codeChecks": {
+    "build": "pass, existing large Three.js chunk advisory retained",
+    "tests": "17 passed, including all 64 exact original messages, five review flags, missing messages, dates, routes, backups and projection"
+  },
+  "unresolved": [
+    "Physical touchscreen gestures and screen-reader output were not exercised.",
+    "Reduced-motion CSS/source behavior was checked; OS media emulation and transition timing were not exercised or recorded on video. Stills support visible states only.",
+    "Only representative monthly and anniversary entries were rendered; data tests cover all original letters."
+  ],
+  "notes": [
+    "No user photos were uploaded, no new dependency or external raster artwork was added, and nothing was published.",
+    "Early Vite HMR logged a transient missing import while new files were being written; a fresh final reload after all files existed had no errors.",
+    "Native browser screenshot outputs include display scaling; environment sizes above are measured CSS innerWidth/innerHeight. book-detail.jpg is a native screenshot clip at x315 y155 width680 height460.",
+    "Pinterest saved screenshots can be covered by a delayed login popup; the direct visual observations and actual app baseline guided this refinement.",
+    "Optional skill evidence-integrity helper was not run. Actual source/capture hashes and artifact file existence were verified locally."
+  ]
+}

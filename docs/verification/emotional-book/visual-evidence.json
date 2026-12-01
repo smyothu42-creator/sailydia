@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Scoped emotional-reading refinement of existing 3D anniversary book; no raster redesign target or 1:1 claim",
+  "platform": "web",
+  "comparison": "existing-system",
+  "baseline": {
+    "width": 735,
+    "height": 684,
+    "artifacts": [
+      {
+        "path": "before-cover.jpg",
+        "kind": "image",
+        "sha256": "991fda1b728d1822e48f070be7f948b9673d280f9725909e5de40a40d579d0ef"
+      },
+      {
+        "path": "before-opening.jpg",
+        "kind": "image",
+        "sha256": "191bc5984c65b02cfcd49daad314f7b0343cba81c7cf70a042d633a9f8bd1943"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "path": "../../../src/BookApp.jsx",
+      "sha256": "7471ac0fb623a774ff389dd26944979869af90e395e84c8958d5e6828b911f78"
+    },
+    {
+      "path": "../../../src/LetterReader.jsx",
+      "sha256": "de1bedb8064740100e6f09c01dfa29f79c4a8d06b1ac67da96b82a447b19685f"
+    },
+    {
+      "path": "../../../src/book-reading.js",
+      "sha256": "3039602c076effb10a01244c11a6b9edaca9e3fdb958e6d2fb47476672b4f558"
+    },
+    {
+      "path": "../../../src/book.css",
+      "sha256": "63a8231a4ab5fdde8274e557ae39599d6957ba501a26c460af1292826d87485a"
+    },
+    {
+      "path": "../../../src/ThreeBookView.jsx",
+      "sha256": "7716acd7775a4a3393bb2aad0e7c72a99be3e91f4d1dab316ece4e17c0e43505"
+    },
+    {
+      "path": "../../../src/story.css",
+      "sha256": "a257528dc850dbe3644ed1e361e0540e06bb18d19d630bb3ee59b94bae490bf1"
+    },
+    {
+      "path": "../../../src/components.jsx",
+      "sha256": "22cf56abab3aa22491f4b759233ef49336d0df063a98be0b1ac0ecb7484bc1d0"
+    },
+    {
+      "path": "../../../src/story-data.js",
+      "sha256": "c60fa9b8781f8e896c359e9c06c9b3bbacfd4035e1f8ea3a51bd385cfbf80725"
+    },
+    {
+      "path": "../../../src/story-content.json",
+      "sha256": "3ae753a82e9a8bf0cc921a44774306210d6d51aacd95940f2f1b5e9de746d83a"
+    },
+    {
+      "path": "../../../src/photo-library.js",
+      "sha256": "82db22a50ed44f8c2ecf661a24f775fb5183a1461d053307c4bb8fe849ae66b8"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-opening",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-envelope",
+      "kind": "interaction"
+    },
+    {
+      "id": "phone-opening-reader",
+      "kind": "interaction"
+    },
+    {
+      "id": "phone-envelope-end",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-opening",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Opening dedication, paired keepsake photograph",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 735,
+        "height": 684
+      },
+      "observed": "Compared before/after captures in the same existing leather-book system. Names, dedication, supplied photo and both primary actions are visible. Actions remain outside scrolling text. At this short paper height the date line remains reachable by scrolling the dedication; it is not all visible initially. Original photo proportions remain contained.",
+      "steps": [
+        "Opened cover",
+        "Inspected opening",
+        "Opened actual-letter reader from fixed dedication action"
+      ],
+      "artifacts": [
+        {
+          "path": "desktop-opening.jpg",
+          "kind": "image",
+          "sha256": "b77198cbf2b12c26a86305bcb7792a00b2665c50e1847fe8e0bc1dbaf1dfcb41"
+        }
+      ]
+    },
+    {
+      "id": "desktop-reading",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Actual first letter, next paired reply, close and return",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 735,
+        "height": 684
+      },
+      "observed": "18px full text preserved with paragraph breaks, sender, recipient and source date. Next moved from sender A to B, resets reader scroll to 0. Escape restored the invoking control and #book/opening. Independently opened the right monthly page reader and closed back to the same #book/month-6 control.",
+      "steps": [
+        "Opened first real letter",
+        "Read full first letter",
+        "Selected next paired reply",
+        "Pressed Escape",
+        "Verified focus and hash",
+        "Opened reader from right page of Month 06",
+        "Pressed Escape and verified same route and initiating button"
+      ],
+      "artifacts": [
+        {
+          "path": "desktop-reader.jpg",
+          "kind": "image",
+          "sha256": "2ee208276c54fa884b4e5e0463246a021acd60823584ceeddb88e4cfdba41d21"
+        }
+      ]
+    },
+    {
+      "id": "desktop-envelope",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Anniversary envelope and separately labeled return routes",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 735,
+        "height": 684
+      },
+      "observed": "Envelope fits on projected paper, draft is labeled on entry and in reader. Direct anniversary navigation requires no puzzle. Cover distinguishes saved anniversary bookmark from last-read opening/month route. Both existing resume actions reached their named destination; bookmark itself was not edited. No console errors observed.",
+      "steps": [
+        "Used Anni chapter shortcut",
+        "Opened envelope into draft reader",
+        "Closed reader",
+        "Visited opening then cover",
+        "Inspected distinct named return links",
+        "Followed last-read opening link",
+        "Followed saved anniversary bookmark link"
+      ],
+      "artifacts": [
+        {
+          "path": "desktop-envelope.jpg",
+          "kind": "image",
+          "sha256": "58231c5114a71d0a471736cc648642754c41c8f9c2aed5702f9fd816d034cb0b"
+        },
+        {
+          "path": "desktop-cover.jpg",
+          "kind": "image",
+          "sha256": "b97b99d39247dfe9b4147d1ef4530860774e5469ee3eb3f4481f649103c4ba40"
+        }
+      ]
+    },
+    {
+      "id": "phone-opening-reader",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Single paper page and optional quiet reader",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 333,
+        "height": 721
+      },
+      "observed": "Narrow layout keeps both dedication actions visible. Reader uses 17px Burmese text, wraps without horizontal overflow (document scrollWidth 333); focused paper and navigation stay usable. These are browser viewport tests, not physical touch tests.",
+      "steps": [
+        "Applied viewport override",
+        "Inspected single-page dedication",
+        "Opened first real letter",
+        "Closed using return control"
+      ],
+      "artifacts": [
+        {
+          "path": "phone-opening.jpg",
+          "kind": "image",
+          "sha256": "164b428380a43f642f002c786a51a0dcc6c78ea969dae54fd71506e3b4a83b94"
+        },
+        {
+          "path": "phone-reader.jpg",
+          "kind": "image",
+          "sha256": "45c7bc4d94ba0f532bbdb32b3dba27c07a8f2120d5397865e9c49e78d75606ad"
+        }
+      ]
+    },
+    {
+      "id": "phone-envelope-end",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Anniversary folio 78 and long-letter ending",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 333,
+        "height": 721
+      },
+      "observed": "Envelope and draft label fit the single page. Opened draft immediately. Native scrolling reached the final paragraph and signature: scrollTop 936.75, clientHeight 456, scrollHeight 1393, within rounding of the end. Paper width and scrollWidth both 290. Escape restored envelope button and same route/side. Restored viewport override.",
+      "steps": [
+        "Navigated directly to anniversary",
+        "Turned to right folio 78",
+        "Opened envelope",
+        "Scrolled the long reader to end",
+        "Inspected last paragraph and signature",
+        "Pressed Escape and checked focus restoration",
+        "Reset viewport override"
+      ],
+      "artifacts": [
+        {
+          "path": "phone-envelope.jpg",
+          "kind": "image",
+          "sha256": "45b84a81a4b1b19e593e5d8be6b5c76f0ca2ca11abb0cf0d1017c8dd16575e23"
+        },
+        {
+          "path": "phone-letter-end.jpg",
+          "kind": "image",
+          "sha256": "b094ee80d565c3eb538c4b598df47df453311d5a5529f7b9cbba6224c6c968fe"
+        }
+      ]
+    }
+  ],
+  "codeChecks": {
+    "build": "pass; existing Three.js chunk exceeds 500 kB advisory",
+    "tests": "17 passed, including exact source-letter preservation, five review flags and missing-letter cases"
+  },
+  "unresolved": [
+    "Physical touch gestures and screen-reader output were not exercised.",
+    "Enlarged system text and the OS reduced-motion setting were not exercised in this pass; no new animation or automatic sound was added.",
+    "Only representative first letters and the long anniversary draft were visually inspected, not all 65 reader entries; data checks cover all 64 original texts and five uncertainty flags."
+  ],
+  "notes": [
+    "Existing page-turn behavior is retained. Stills do not claim motion timing or animation fidelity.",
+    "Research facts and design inferences are separated in docs/research/emotional-book.md.",
+    "Optional evidence-integrity helper was not run; file existence and SHA-256 values were computed from actual local captures and source bytes."
+  ]
+}

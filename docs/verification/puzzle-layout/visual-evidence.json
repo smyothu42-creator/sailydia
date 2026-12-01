@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Scoped puzzle layout refinement against user screenshot: preserve cream/rose identity, make board primary, group play controls and reference/tray, support phones. Browser viewport overrides requested 390x844 and 900x768; actual CSS viewports measured 433x938 and 1000x853.",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/BookApp.jsx",
+      "sha256": "d33ab58de80883cb71dfd7f08e71791948f6c201032ea6d5de5975660e00f75b"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/JigsawPuzzle.jsx",
+      "sha256": "35dae9147733cd2da05f6ebbe1b73b81762c5a055894c05f30533dafa8a0cd6a"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book.css",
+      "sha256": "052ac09f359f16b789bc45b3d72979b66d04cf1f2d6ed646ca45aae02a6b8b26"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-ready",
+      "kind": "visual"
+    },
+    {
+      "id": "keyboard-play",
+      "kind": "interaction"
+    },
+    {
+      "id": "phone",
+      "kind": "interaction"
+    },
+    {
+      "id": "laptop",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-ready",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Ready",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Board is the largest element; reference, smaller prize, 3 by 3 tray, help and actions are visible together.",
+      "artifacts": [
+        {
+          "path": "desktop.jpg",
+          "kind": "image",
+          "sha256": "bafb45c42cd35fe6577e154c64652f6150ed5cf592d4f82c0c395a1bdda6ddad"
+        }
+      ]
+    },
+    {
+      "id": "keyboard-play",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Running after one correct piece",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "observed": "Timer is visible and one piece is placed with eight remaining.",
+      "artifacts": [
+        {
+          "path": "playing.jpg",
+          "kind": "image",
+          "sha256": "f75251acf77d9f5c3ef8d2d2aa262da3b98d8622e375500428c610c7b68bde45"
+        }
+      ],
+      "steps": [
+        "Start",
+        "Press Enter on piece 1",
+        "Press Enter on slot 1"
+      ]
+    },
+    {
+      "id": "phone",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Running, chooser, tray and answer",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "observed": "Single-column dialog scrolls vertically; chooser, tray, focus outline and return action remain reachable; measured dialog scrollWidth equals clientWidth (412px).",
+      "artifacts": [
+        {
+          "path": "phone-top.jpg",
+          "kind": "image",
+          "sha256": "2bfca15cfe024e209d4dd6685aa72207cd754ae66833e0477afbd704046171b9"
+        },
+        {
+          "path": "phone-picker.jpg",
+          "kind": "image",
+          "sha256": "ca1e6f41b4874780c2bcdf656bbafa364f363e704f971d7cfefae20e0ff27cae"
+        },
+        {
+          "path": "phone-tray.jpg",
+          "kind": "image",
+          "sha256": "60ae13f4b558ac87049415afab0202c5554c3581d65ce49d603bbbfd999c3cbc"
+        },
+        {
+          "path": "phone-answer.jpg",
+          "kind": "image",
+          "sha256": "b162e8ac9bc61e3bf11bbc0e5b07ea87d3dbb30df864f86d498cb210d2028e1e"
+        }
+      ],
+      "steps": [
+        "Open chooser",
+        "Select photo 179",
+        "Tab to answer action",
+        "Reveal answer",
+        "Restart"
+      ]
+    },
+    {
+      "id": "laptop",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Ready with photo 179",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1000,
+        "height": 853
+      },
+      "observed": "Two-column board and sidebar fit; keyboard focus remains visible.",
+      "artifacts": [
+        {
+          "path": "laptop.jpg",
+          "kind": "image",
+          "sha256": "fc34bead552830fc861b12c5a41fc3c692f7d64b1a2cbd40396d25acbbe55f4d"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "Physical touch dragging and reduced-motion emulation were not exercised; pointer logic and existing reduced-motion behavior were preserved.",
+    "No pixel-perfect target claim; supplied screenshot was the incumbent baseline."
+  ],
+  "validation": {
+    "tests": "34 passed",
+    "build": "passed; existing large-chunk warning"
+  }
+}

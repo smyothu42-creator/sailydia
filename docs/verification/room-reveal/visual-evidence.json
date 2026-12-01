@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Watercolor room reveal: the opening starts on the closed book, then a beige paper wash is erased object by object while the camera pulls back to the room overview.",
+  "date": "2026-12-01",
+  "environment": {
+    "app": "vite preview on http://localhost:4179 serving the production build",
+    "browser": "Headless Google Chrome 158 with SwiftShader, driven over CDP; reveal frames advanced by replacing requestAnimationFrame with a manual stepper because real-time frames collapse under software WebGL",
+    "viewports": ["1440x900", "390x844"]
+  },
+  "checks": [
+    {
+      "id": "tests",
+      "observed": "npm test passes on the working tree used for the reveal pass.",
+      "artifact": null
+    },
+    {
+      "id": "build",
+      "observed": "npm run build succeeds.",
+      "artifact": null
+    },
+    {
+      "id": "desktop-sequence",
+      "observed": "Stepped frames at 0.9s, 1.5s, 2.1s, 2.7s, 3.3s and 4.5s of reveal time at 1440x900 show the closed book inside a paper hole first, then the desk, lamp and clock, then the window, bookshelf, pictures, polaroids, gramophone and crate, with walls and floor clearing last; the overlay reports data-stage running with opacity 1 until the 3.9s fade-out and the state becomes done with the overlay removed.",
+      "artifact": "reveal-1440x900-0900ms.png to reveal-1440x900-4500ms.png"
+    },
+    {
+      "id": "phone-sequence",
+      "observed": "At 390x844 the same stepped pass showed the washed closed book and then the room emerging, ending on the portrait overview.",
+      "artifact": "reveal-390x844-0900ms.png, reveal-390x844-3300ms.png"
+    },
+    {
+      "id": "first-visit-entry",
+      "observed": "Driving the real first-visit card (sealed, open, enter room) reached the leaving stage with the reveal overlay created, then finished with data-room-reveal done on the overview and the intro removed; no runtime exceptions.",
+      "artifact": "first-visit-overview.png"
+    },
+    {
+      "id": "reduced-motion",
+      "observed": "With prefers-reduced-motion emulated, data-room-reveal went straight to done, no .book-room-wash element existed, and the overview rendered.",
+      "artifact": "reduced-motion-overview.png"
+    },
+    {
+      "id": "resize-mid-reveal",
+      "observed": "Switching emulated metrics from 1440x900 to 390x844 at 1.5s of reveal time rebuilt the overlay canvas to 390x844 and retargeted the final pose; the reveal completed in portrait framing with no runtime exceptions.",
+      "artifact": "resize-mid-reveal-390x844.png"
+    },
+    {
+      "id": "post-reveal-interaction",
+      "observed": "After the reveal reached done, a CDP mouse click on the gramophone opened the dialog titled Our soundtrack.",
+      "artifact": "gramophone-after-reveal.png"
+    }
+  ],
+  "limitations": [
+    "The stepped capture proves frame states, not real-time motion feel on hardware.",
+    "Physical touch devices, screen-reader output and audio were not exercised.",
+    "Screenshots include only photos already bundled in public/."
+  ]
+}

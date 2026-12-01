@@ -1,0 +1,53 @@
+/* Watercolour house: paper, botanical ink and pressed-rose accents. */
+:root{--ink:#394637;--muted:#69735e;--paper:#f6f1e5;--accent:#6e8064;--room-ivory:#f6f1e5;--room-gold:#9b7954;--room-night:#e8e4d5}
+.house-experience{background:#e8e4d5}
+.house-experience .room-vignette{box-shadow:inset 0 0 90px 18px #f1eddf8a;border:14px solid #f3efe4}
+.house-experience .room-vignette:after{content:'';position:absolute;inset:0;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.55' d='M0 0h180v180H0z'/%3E%3C/svg%3E");pointer-events:none}
+.house-experience .room-header{padding:32px 38px}
+.house-experience .room-brand{color:#354733;text-shadow:0 1px 12px #fff8df}
+.house-experience .room-brand small{color:#5d6c54;font-size:11px;letter-spacing:0}
+.house-experience .brand-sprig{color:#6e8064}
+.house-experience .room-control{background:#f8f3e6ed;color:#42513d;border:1px solid #a6ad936e;backdrop-filter:none;border-radius:5px;box-shadow:0 2px 4px #4147310a;min-height:44px}
+.house-experience .room-control:hover{background:#e4e9d7}
+.house-experience .room-control.is-playing{color:#3b623c;border-color:#708665}
+.house-experience .house-breadcrumb{color:#374d35;text-shadow:none;background:#f6f1e5ed;padding:0 12px;border-radius:3px;top:104px}
+.house-experience .house-breadcrumb button,.house-experience .house-breadcrumb>span:last-child{color:#46593c}
+.house-experience .house-caption{background:#f7f2e6f2;color:#3b4c36;text-shadow:none;padding:22px 25px;border-radius:2px 15px 3px 4px;border:1px solid #aca68b50;box-shadow:0 4px 16px #42452e0c;max-width:350px}
+.house-experience .house-caption h1{color:#3b4c36;font-style:normal;font-size:36px;letter-spacing:-1px}
+.house-experience .house-caption>p{color:#58654c;font-size:13px;line-height:2}
+.house-experience .house-caption .room-location{color:#6d795e;letter-spacing:0;font-size:11px}
+.house-experience .room-location>span{background:#b58580}
+.place-home .house-caption{bottom:114px;left:38px}
+.place-home .house-caption h1{font-size:47px}
+.house-experience .place-activities button{background:#e7ebdc;border:1px solid #a3ac9080;color:#42563a;backdrop-filter:none;min-height:44px;font-size:12px;border-radius:3px}
+.house-experience .place-activities button:hover{background:#d4dfc7}
+.house-experience .room-help-link{color:#556c49;border-color:#9fa88d;min-height:44px}
+.house-experience .object-label{background:#fcf6e8f5;color:#40533a;border:1px solid #8f9c7b;border-radius:4px 10px 4px 5px;box-shadow:0 2px 8px #3d4f2f14;backdrop-filter:none;min-height:44px;font-size:14px}
+.house-experience .object-label:hover{background:#e3e9d6;border-color:#657954}
+.house-experience .object-label:after{background:#6d8059}.house-experience .object-dot{background:#7b8e68;box-shadow:0 0 0 4px #edf1e233}
+.house-experience .house-dock{background:#f7f2e6f5;border:1px solid #a6ad93;border-radius:5px;box-shadow:0 5px 20px #3948331a;backdrop-filter:none}
+.house-experience .house-dock button{color:#536149;border-radius:3px}
+.house-experience .house-dock button:hover{background:#e4e9d8}
+.house-experience .house-dock button[aria-current=page]{background:#dce4ce;color:#394f30;box-shadow:inset 0 -2px #7b9065}
+.house-experience .house-dock.arrival-dock{background:#6f8262;border-color:#5e7351;border-radius:4px 14px 4px 12px;bottom:42px}
+.house-experience .house-dock .enter-home{color:#fff8e8;border-radius:inherit;height:58px}
+.house-experience .house-dock .enter-home:hover{background:#5d7451}
+.house-experience .room-status,.house-experience .room-demo-note{color:#4b5e40;text-shadow:none;background:#f6f1e5ed;padding:5px 9px;border-radius:3px}
+.house-experience .room-status>button{color:#4b5e40;border-color:#8e9e7e;min-width:30px;min-height:30px}
+.house-experience .experience-panel{background:#f6f1e5;border-radius:4px 12px 4px 4px;box-shadow:0 10px 45px #2c3d2a30}
+.house-experience .room-letter-paper{background:#fffbef;border-color:#d7cfb6}
+.house-experience .experience-panel-header{background:#e9ecdf}
+.house-experience .room-loading{background:#eeeadd;color:#495d3f}
+.house-experience .room-dock button:focus-visible,.house-experience .room-control:focus-visible,.house-experience .object-label:focus-visible{outline:3px solid #8b5960;outline-offset:3px}
+@media(max-width:650px){.house-experience .room-vignette{border-width:7px;box-shadow:inset 0 0 50px #f3efdf55}.house-experience .room-header{padding:23px 20px}.house-experience .room-brand small{font-size:9px;max-width:135px}.house-experience .house-caption{left:20px;right:20px;max-width:310px;padding:16px 18px;bottom:150px}.place-home .house-caption{bottom:136px;max-width:285px}.place-home .house-caption h1{font-size:36px}.house-experience .house-caption h1{font-size:30px;margin-bottom:9px}.house-experience .house-caption>p{font-size:12px;margin-bottom:0}.house-experience .house-breadcrumb{top:91px;left:20px}.house-experience .house-dock.arrival-dock{bottom:49px}.house-experience .room-status{font-size:9px}.house-experience .object-label{font-size:12px}.house-experience .place-activities button{font-size:11px}.house-experience .room-control{padding:8px}.house-experience .sound-control>span{display:none}}
+@media(max-height:620px) and (min-width:651px){.house-experience .house-caption{bottom:108px;padding:12px 18px}.house-experience .house-caption h1{font-size:30px}.house-experience .house-breadcrumb{top:86px}}
+/* Keep ink legible against every room, including the night sky. */
+.house-experience .room-brand{background:#f7f2e6f2;border-radius:3px 10px 3px 3px;padding:10px 13px;margin:-10px -13px}
+.place-home .room-status>button{display:none}
+.house-experience .house-dock .enter-home>span{white-space:nowrap}
+@media(max-width:650px){.house-experience .house-dock.arrival-dock .enter-home{width:220px;min-width:220px;flex:none}.place-home .room-status{bottom:14px}.house-experience .room-brand{padding:7px 9px;margin:-7px -9px}}
+.soundtrack-library{margin:18px 0}.soundtrack-track{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:14px 0;border-bottom:1px solid #d4d8c7}.soundtrack-select{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;width:100%;min-height:48px;padding:9px 12px;border:1px solid transparent;border-radius:3px}.soundtrack-select>span{font-family:Georgia,serif;font-size:19px}.soundtrack-select small{font-size:12px;line-height:1.8;overflow-wrap:anywhere;max-width:100%}.soundtrack-select:disabled{color:#626b5a;cursor:default}.soundtrack-select[aria-pressed=true]:not(:disabled){background:#e3e9d8;border-color:#8d9f7c}.soundtrack-upload{position:relative;display:grid;place-items:center;min-height:44px;border:1px solid #98a489;border-radius:4px;padding:8px 12px;font-size:12px;cursor:pointer;color:#3b5034;background:#f9f6eb}.soundtrack-upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.soundtrack-upload:focus-within{outline:3px solid #8b5960;outline-offset:3px}.soundtrack-track .quiet{font-size:12px}
+
+.soundtrack-local{margin-top:24px}.soundtrack-local summary{cursor:pointer;min-height:44px;line-height:1.8;padding:10px 0}
+
+.soundtrack-preview{margin:22px 0}.soundtrack-preview iframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:4px;background:#20251d}

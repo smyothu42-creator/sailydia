@@ -1,0 +1,50 @@
+{
+  "scope": "puzzle-photos",
+  "checks": [
+    "Photo choice changed from 178 to 179 and 193",
+    "Last page offers final photo 193 and disables next pagination",
+    "All 9 pieces correctly placed to completion",
+    "4x4 selection resets board to 16 pieces",
+    "Reference print, board and tray remain present without timer",
+    "Desktop and narrow layouts inspected"
+  ],
+  "sources": [
+    {
+      "path": "src/ThreeBookView.jsx",
+      "sha256": "2dce03db99d89ffd200e2d27815490700086cafb3b69783a5314c9c24ab0065a"
+    },
+    {
+      "path": "src/book-room.js",
+      "sha256": "f2c538cb7a63bb264281438fb94fbe8fbfda55f547de8a849ffe75d78d471299"
+    },
+    {
+      "path": "src/book.css",
+      "sha256": "31f9ed50e021d4cde12606b610e15f8316d7ac709b51c7f6337327c065f2fbbe"
+    },
+    {
+      "path": "src/BookApp.jsx",
+      "sha256": "b01a8a767c249eefe3bcdf472293606628756efa87fd8d0a89da612c3de09ede"
+    },
+    {
+      "path": "src/JigsawPuzzle.jsx",
+      "sha256": "3484d2a84637b95c36714efdb98150793254b09a89fc0344bb5fd72ec7e22b01"
+    },
+    {
+      "path": "src/PuzzlePhotoPicker.jsx",
+      "sha256": "d33ddac8c967f04f02c1e7bde6c24963337651a5eed149ea19b299c2f217c327"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "desktop-reference.png",
+      "sha256": "8ac08ed63f3ae794cfb9e1506b742d5741d4cbbc7ac39d71b9bd3613afb1235a"
+    },
+    {
+      "path": "mobile-reference.png",
+      "sha256": "6641bb9d24d7fa0a00bea0676a3a00c3b36997763eaabfa05d86f976a7586716"
+    }
+  ],
+  "limitations": [
+    "Physical touch and screen-reader speech not exercised; reduced-motion support implemented but OS preference not emulated."
+  ]
+}

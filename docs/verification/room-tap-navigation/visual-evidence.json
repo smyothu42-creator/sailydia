@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Tap-in-room navigation pass: the stacked bottom menu is gone; each room keepsake and the closed book navigate by direct tap, and a labelled button row appears only when keyboard focus enters the room controls.",
+  "date": "2026-12-01",
+  "environment": {
+    "app": "Vite dev server on 127.0.0.1:5179",
+    "browser": "Headless Google Chrome with SwiftShader, driven over CDP with Emulation.setDeviceMetricsOverride 390x844 (deviceScaleFactor 2, touch enabled)"
+  },
+  "checks": [
+    {
+      "id": "tests",
+      "observed": "npm test: 25 tests pass, including the roomOverviewPose desk-framing assertions at 1422x800 and 390x844.",
+      "artifact": null
+    },
+    {
+      "id": "build",
+      "observed": "npm run build succeeds",
+      "artifact": null
+    },
+    {
+      "id": "overview-framing-390",
+      "observed": "At a true 390x844 viewport the shelf scratch card, the jigsaw wall painting, the music box on its round side table and the closed book are all fully inside the frame; the drag help pill stays within the viewport.",
+      "artifact": "room-overview-390x844.png"
+    },
+    {
+      "id": "tap-scratch",
+      "observed": "CDP touch tap on the bookshelf card opened the dialog titled ခဲခြစ်ကတ်လေး.",
+      "artifact": "scratch-tap-390x844.png"
+    },
+    {
+      "id": "tap-puzzle",
+      "observed": "CDP touch tap on the wall painting opened the dialog titled နံရံက ပဟေဠိ.",
+      "artifact": "puzzle-tap-390x844.png"
+    },
+    {
+      "id": "tap-music",
+      "observed": "CDP touch tap on the music box opened the dialog titled Our soundtrack. The embedded YouTube player reports 'Video unavailable' in headless Chrome; real playback is still unverified.",
+      "artifact": "music-tap-390x844.png"
+    },
+    {
+      "id": "tap-book",
+      "observed": "CDP touch tap on the closed book switched the view to data-approach=\"walking\".",
+      "artifact": null
+    },
+    {
+      "id": "keyboard-row",
+      "observed": "Focusing the room region and pressing Tab moved focus to the first room button and made the labelled row visible (opacity 1), fully inside the 390px viewport.",
+      "artifact": "keyboard-row-390x844.png"
+    }
+  ],
+  "limitations": [
+    "Headless Chrome enforces a 500px minimum window width; window-size-only screenshots at 390px crop a 500px layout and misrepresent the phone view. The captures here use CDP device emulation instead.",
+    "Touch input was emulated through CDP, not exercised on a physical phone.",
+    "The YouTube embed cannot stream in this headless environment; successful playback remains unverified.",
+    "Only the 390x844 overview was captured in this pass; desktop framing was covered by the existing room-visible evidence and the projection tests."
+  ]
+}

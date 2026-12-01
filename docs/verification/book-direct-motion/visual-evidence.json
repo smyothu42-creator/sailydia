@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Continuous physical cover opening/closing and direct drag perspective on the existing authored Three.js book",
+  "platform": "web",
+  "sources": [
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/ThreeBookView.jsx",
+      "sha256": "05e72367774465b3d85c6578be46c5b3b2768654111ff92977a6ed574647c62c"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/BookApp.jsx",
+      "sha256": "4c8891261f142171a19edf618acf08ab5a75135859b8a2d96e515ff54ab4cddd"
+    },
+    {
+      "path": "/Users/saimyothu/Documents/ChatGPT/new project/src/book.css",
+      "sha256": "1e25fe3886c285f2282f833ed8cf0cc9c9269f0edea69146f2cade50e378e134"
+    }
+  ],
+  "comparison": "existing-system",
+  "requiredChecks": [
+    {
+      "id": "opening",
+      "kind": "motion"
+    },
+    {
+      "id": "closing",
+      "kind": "motion"
+    },
+    {
+      "id": "mobile-opening",
+      "kind": "motion"
+    },
+    {
+      "id": "mobile-closing",
+      "kind": "motion"
+    },
+    {
+      "id": "desktop-direct-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "mobile-direct-drag",
+      "kind": "interaction"
+    },
+    {
+      "id": "cover-drag-click-separation",
+      "kind": "interaction"
+    },
+    {
+      "id": "photo-click",
+      "kind": "interaction"
+    },
+    {
+      "id": "page-corner",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "opening",
+      "kind": "motion",
+      "status": "pass",
+      "state": "opening",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Start from the opposite book state",
+        "Click cover to open, or previous-page control on page 1 to close",
+        "Capture live browser frames through the settled state",
+        "Inspect sampled frames and verify monotonic cover progress and final enabled controls"
+      ],
+      "observed": "33 live frames captured; progress reaches 1.0. Cover, page packet and camera transition together; final paper aligns and navigation is available. Frame sampling is not a frame-rate benchmark.",
+      "artifacts": [
+        {
+          "path": "opening.mp4",
+          "kind": "video",
+          "sha256": "e116241ecf4550817029becbbd32d72a604128d83090e49d17ce8b8b453129d9"
+        },
+        {
+          "path": "opening-contact.jpg",
+          "kind": "image",
+          "sha256": "afd11fb0e4e7b59c9a5d0721343959bbc9732127e66501f19c61773d3d28d834"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "kind": "motion",
+      "status": "pass",
+      "state": "closing",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Start from the opposite book state",
+        "Click cover to open, or previous-page control on page 1 to close",
+        "Capture live browser frames through the settled state",
+        "Inspect sampled frames and verify monotonic cover progress and final enabled controls"
+      ],
+      "observed": "47 live frames captured; progress reaches 0.0. Cover, page packet and camera transition together; final paper aligns and navigation is available. Frame sampling is not a frame-rate benchmark.",
+      "artifacts": [
+        {
+          "path": "closing.mp4",
+          "kind": "video",
+          "sha256": "28d730d4c14f5dc2f7bbc8b54e5ec966add04b09943a24a9e9697a3681486e43"
+        },
+        {
+          "path": "closing-contact.jpg",
+          "kind": "image",
+          "sha256": "f07954fcc99fb8383e3af2ce2f978d219d7d24f7cc54010f9d2713d309ea9ea8"
+        }
+      ]
+    },
+    {
+      "id": "mobile-opening",
+      "kind": "motion",
+      "status": "pass",
+      "state": "mobile-opening",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Start from the opposite book state",
+        "Click cover to open, or previous-page control on page 1 to close",
+        "Capture live browser frames through the settled state",
+        "Inspect sampled frames and verify monotonic cover progress and final enabled controls"
+      ],
+      "observed": "18 live frames captured; progress reaches 1.0. Cover, page packet and camera transition together; final paper aligns and navigation is available. Frame sampling is not a frame-rate benchmark.",
+      "artifacts": [
+        {
+          "path": "mobile-opening.mp4",
+          "kind": "video",
+          "sha256": "d61b801ffd1c496a3c8870b5e02764ee4ff9ecc0a0ec35efb691a1876d7e7e5c"
+        },
+        {
+          "path": "mobile-opening-contact.jpg",
+          "kind": "image",
+          "sha256": "c6fc77c413d5ae590c9f3a6395f6e09bc9cff44cb2a128b80521352e47050627"
+        }
+      ]
+    },
+    {
+      "id": "mobile-closing",
+      "kind": "motion",
+      "status": "pass",
+      "state": "mobile-closing",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Start from the opposite book state",
+        "Click cover to open, or previous-page control on page 1 to close",
+        "Capture live browser frames through the settled state",
+        "Inspect sampled frames and verify monotonic cover progress and final enabled controls"
+      ],
+      "observed": "17 live frames captured; progress reaches 0.0. Cover, page packet and camera transition together; final paper aligns and navigation is available. Frame sampling is not a frame-rate benchmark.",
+      "artifacts": [
+        {
+          "path": "mobile-closing.mp4",
+          "kind": "video",
+          "sha256": "f98274f126382cfcc721b28e4658ae4c18dfe3f57ea756bd00c1231870469dc4"
+        },
+        {
+          "path": "mobile-closing-contact.jpg",
+          "kind": "image",
+          "sha256": "3f57fa1fedb4126236b99104caed4989f6afcfca221320d57e1aff069b853ca9"
+        }
+      ]
+    },
+    {
+      "id": "desktop-direct-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "desktop-direct-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 1422,
+        "height": 800
+      },
+      "steps": [
+        "Drag paper/background",
+        "Turn to next spread",
+        "Reset",
+        "Focus book region, press ArrowRight and 0"
+      ],
+      "observed": "Dragging paper/background changes perspective without an inspection mode. Board corners stay visible. Reset restores reading. Custom view persists through a page turn. Keyboard ArrowRight on the book region rotates without changing the route; 0 resets.",
+      "artifacts": [
+        {
+          "path": "desktop-drag.png",
+          "kind": "image",
+          "sha256": "76ef615ccb86874240603ec380dbb86c39decfacd27a544ea9843878a241cd9c"
+        }
+      ]
+    },
+    {
+      "id": "mobile-direct-drag",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "mobile-direct-drag",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Resize viewport",
+        "Drag exposed paper/background",
+        "Reset view"
+      ],
+      "observed": "Mouse drag at a narrow viewport rotates the tall single page. Reset restores the page. This is not physical-touch validation.",
+      "artifacts": [
+        {
+          "path": "mobile-drag.png",
+          "kind": "image",
+          "sha256": "c6a4162ccf26bb776bb44406cc1fc57b4b177fb9db88b1fffdaf24400c3dc145"
+        }
+      ]
+    },
+    {
+      "id": "cover-drag-click-separation",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "cover-drag-click-separation",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Drag cover",
+        "Verify unchanged cover route",
+        "Reset and click cover"
+      ],
+      "observed": "Dragging the cover changes perspective and leaves #book/cover selected; a subsequent deliberate click opens it.",
+      "artifacts": [
+        {
+          "path": "mobile-cover-drag.png",
+          "kind": "image",
+          "sha256": "c13ad7f358dbaf0c07d21b0c35c171517055cf929972535a12b75cd509d81aa7"
+        }
+      ]
+    },
+    {
+      "id": "photo-click",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "photo-click",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Turn to opening page 2",
+        "Click photo",
+        "Close dialog"
+      ],
+      "observed": "Photo button opens the full-image dialog and close restores focus.",
+      "artifacts": [
+        {
+          "path": "photo-click.png",
+          "kind": "image",
+          "sha256": "591d434c23902f75874b5ba51a3900896a441d01e08522fe597a52189916c5e3"
+        }
+      ]
+    },
+    {
+      "id": "page-corner",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "page-corner",
+      "environment": {
+        "kind": "browser",
+        "name": "ChatGPT in-app browser",
+        "width": 433,
+        "height": 938
+      },
+      "steps": [
+        "Start on opening page 2",
+        "Drag lower-right corner leftward",
+        "Verify year-1 and reading perspective"
+      ],
+      "observed": "Dragging the page corner advances to #book/year-1; perspective stays reading.",
+      "artifacts": [
+        {
+          "path": "mobile-corner-turn.png",
+          "kind": "image",
+          "sha256": "0cb36146abe4ade81c30846f94a2ee611576762024d319c754bc818ff37b42a4"
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "Physical touch, two-finger pinch, screen reader output, OS reduced-motion emulation and sustained device performance were not verified.",
+    "Narrow viewport override requested 390x844; effective CSS viewport was 433x938 under the active browser zoom. Viewport override was reset after testing.",
+    "Videos assemble sequential live screenshots at measured sampling intervals; playback frame rate is not a 60fps performance claim."
+  ],
+  "consoleErrors": [],
+  "tripo": {
+    "probe": "TRIPO_API_KEY=MISSING",
+    "generationTasks": 0,
+    "externalPersonalUploads": 0,
+    "implementation": "Existing authored Three.js geometry; no generated model required."
+  }
+}

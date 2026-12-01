@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "anniversary-book.visual-evidence.v1",
+  "scope": "Moodboard watercolor illustrations, the local watercolor photo view, and monthly excerpt cards; screenshots of final states, not transition timing",
+  "date": "2026-11-30",
+  "environment": {
+    "desktop": {"width": 1422, "height": 800, "deviceScaleFactor": 2},
+    "mobile": {"width": 390, "height": 844, "deviceScaleFactor": 2, "mobile": true},
+    "browser": "headless Chrome via CDP, Vite dev server"
+  },
+  "checks": [
+    {
+      "id": "month-cards-desktop",
+      "observed": "Two cream cards, one per side, each with a background-keyed sprig, date/recipient meta, a 140-character verbatim excerpt and 'အပြည့်အစုံ ဖတ်မယ်'. No full letter on the spread. Two cards render; sprig sources resolve to the -cut assets.",
+      "artifact": "desktop-month-cards.jpg"
+    },
+    {
+      "id": "month-card-reader",
+      "observed": "Clicking the first card opens the dialog title 'မောင် ဆီက စာ' with 172 characters of full letter text; closing with a real Escape key closes the dialog and returns focus to '.month-letter-card'.",
+      "artifact": "mobile-month-reader.jpg"
+    },
+    {
+      "id": "opening-and-sprigs",
+      "observed": "The dedication shows the café-corner watercolor as a soft vignette. The year spread shows the botanical sprig seamlessly on paper with no visible square background.",
+      "artifacts": ["mobile-opening-cafe.jpg", "mobile-year-sprig.jpg"]
+    },
+    {
+      "id": "puzzle-and-closing-art",
+      "observed": "The garden gate is a small mounted, slightly rotated print; the closing spread pairs the dusk-bench print with the open-journal photo in cream mats. The puzzle page scrolls 52 CSS px to reach its settings and board.",
+      "artifacts": ["mobile-puzzle-mount.jpg", "desktop-closing-art.jpg"]
+    },
+    {
+      "id": "keepsake-deck",
+      "observed": "The keepsake deck shows the day counter (၁၄၆၀ ရက်, 1 day to the next anniversary on the check date), a verbatim excerpt card, and the pressed daisy sprig at the header without a paper rectangle.",
+      "artifact": "mobile-keepsake-deck.jpg"
+    },
+    {
+      "id": "watercolor-toggle",
+      "observed": "Album viewer: the toggle changes the image to a locally painted JPEG data URL and back. Changing photos resets the toggle to original, and re-applying paints the new photo. The lightbox uses the same component and also reaches the painted state at 390×844. No network upload of the photo was observed.",
+      "artifacts": ["desktop-album-watercolor.jpg", "mobile-lightbox-watercolor.jpg"]
+    }
+  ],
+  "limitations": [
+    "Physical touch gestures, screen-reader output and OS reduced-motion emulation were not exercised in this pass.",
+    "Screenshots record final states; page-turn, paint-progress and hover timing are not shown.",
+    "Photo year grouping remains provisional; no event date was inferred from filenames.",
+    "Only one photo was painted in each entry point for this evidence pass; the shared component and cache path were exercised across two album photos."
+  ]
+}

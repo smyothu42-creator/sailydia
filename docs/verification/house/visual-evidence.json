@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Four-room home plus exterior entrance and connecting hallway; supersedes the single room UI.",
+  "platform": "web",
+  "comparison": "target",
+  "target": {
+    "path": "../../design/house-entrance-target.png",
+    "sha256": "96bad39501ea03139d0dbd94d1268649669416b017de59b5739a6856a51d5f56",
+    "kind": "image"
+  },
+  "sources": [
+    {
+      "path": "../../../src/main.jsx",
+      "sha256": "3aefaa2f57c9c8c2fb34d430adc70d184cf0c5b205b65143b1f6db8c7b289ff7"
+    },
+    {
+      "path": "../../../src/components.jsx",
+      "sha256": "2e10818d3485f373c24cb0993a38f5bab96daaa94285296f7a945e179a180c34"
+    },
+    {
+      "path": "../../../src/HouseScene.jsx",
+      "sha256": "1b5f92d2f13c63715e4cf94aa5bb22c27e133cc90ed69a6bd8d000cef65a4583"
+    },
+    {
+      "path": "../../../src/house-builders.js",
+      "sha256": "687b599625694ecdb14500a16600fdc21f25d533b6a314249cfceb1e0d858777"
+    },
+    {
+      "path": "../../../src/house-config.js",
+      "sha256": "1e8cc552ffc0478fc75249712d97657553c36e5c933f9a221e241283b522ed9b"
+    },
+    {
+      "path": "../../../src/house.css",
+      "sha256": "743f39985e90bd7488e21a5098f7a6b5a6fca62e20308569502b495dcc6d553b"
+    },
+    {
+      "path": "../../../src/styles.css",
+      "sha256": "ad0825f6233aa6fe01cdeb3a3b8c376e5c61aae1ae0884e0aca27519d270e05a"
+    },
+    {
+      "path": "../../../src/room.css",
+      "sha256": "bdce3a2163b5a267a17b81bf8e014ebba30a29ca509f8ee3d76fdabb7fa31bfe"
+    },
+    {
+      "path": "../../../src/data.js",
+      "sha256": "2f0bf86da83261ba55a23c23f3fab37fdd7e728465482acf56fd6e34b5e236bb"
+    },
+    {
+      "path": "../../../index.html",
+      "sha256": "0335a9ae191fd8b54b0921a0ba219e74d9d5a99c32032cafc27e0d4eb696bb24"
+    },
+    {
+      "path": "../../../package.json",
+      "sha256": "6af07e5a318d4bc1e4a620515410651286307c75daf1d8bb689c6217ad387fa4"
+    },
+    {
+      "path": "../../../package-lock.json",
+      "sha256": "5301580b7860199308e1a1742ce2bd4973a6b0ef76d8254ac24a384526ade0a9"
+    },
+    {
+      "path": "../../../vite.config.js",
+      "sha256": "0ea84b4e2909b04e4c1cb1b92392a9f85bcb46605472763b15935d3498ba8ed3"
+    },
+    {
+      "path": "../../../public/sample-landscape.png",
+      "sha256": "ccbe84892c7a01faad3beadbd1eb80a84218a1c8985d5be7a1d6d69c949d444e"
+    },
+    {
+      "path": "../../../public/demo-melody.wav",
+      "sha256": "d6e15110b897d434f52ba78016638ea56dcbca25660e963cc970c2cce172cc1a"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "spaces",
+      "kind": "visual"
+    },
+    {
+      "id": "navigation",
+      "kind": "interaction"
+    },
+    {
+      "id": "activities",
+      "kind": "interaction"
+    },
+    {
+      "id": "phone",
+      "kind": "interaction"
+    },
+    {
+      "id": "target-fidelity",
+      "kind": "visual"
+    }
+  ],
+  "checks": [
+    {
+      "id": "spaces",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Entrance, hallway and all four rooms",
+      "observed": "Inspected independent native screenshots. Distinct furniture, lighting and windows render in all spaces. Fixed initially hidden exterior, enclosed observatory camera and caption/pin overlap. Geometry is a stylized interpretation of the concept.",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "artifacts": [
+        {
+          "path": "entrance.jpg",
+          "sha256": "f1492c41d96ab7939046ad3599fb87953268e83beb8bb4fadf6232340e820d6f",
+          "kind": "image"
+        },
+        {
+          "path": "hall.jpg",
+          "sha256": "858b952abcad2b1c0c52dc38dc72cf4f31c2c46d4cde91f7962d18f3ec47676e",
+          "kind": "image"
+        },
+        {
+          "path": "cafe.jpg",
+          "sha256": "86afd8158a85e718f6abcab2d8d822038b1c882007631f75b8a831d6d6e08e55",
+          "kind": "image"
+        },
+        {
+          "path": "train.jpg",
+          "sha256": "caee6c442bd91fbac1ae9aba1ceff2c631e85cf8b9159b93e7f96251271ccbda",
+          "kind": "image"
+        },
+        {
+          "path": "cabin.jpg",
+          "sha256": "69a2e28e0617f3684b01c61f640f3eee9da5bfb903567e16e0f4611c6219d1ab",
+          "kind": "image"
+        },
+        {
+          "path": "observatory.jpg",
+          "sha256": "561975564c551d2f87d151713f8d28e3a8e2b79b1d241f8f0d1939365f3b8572",
+          "kind": "image"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Exterior \u2192 hallway \u2192 rooms and return",
+      "observed": "Physical mesh clicks, semantic navigation and current-room activity routes worked. Fresh reload had no console errors or warnings. A development HMR createRoot warning occurred before reload; it did not reproduce on fresh load.",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "artifacts": [
+        {
+          "path": "hall.jpg",
+          "sha256": "858b952abcad2b1c0c52dc38dc72cf4f31c2c46d4cde91f7962d18f3ec47676e",
+          "kind": "image"
+        },
+        {
+          "path": "cafe.jpg",
+          "sha256": "86afd8158a85e718f6abcab2d8d822038b1c882007631f75b8a831d6d6e08e55",
+          "kind": "image"
+        },
+        {
+          "path": "observatory.jpg",
+          "sha256": "561975564c551d2f87d151713f8d28e3a8e2b79b1d241f8f0d1939365f3b8572",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Clicked physical front door into hallway",
+        "Clicked physical caf\u00e9 door into caf\u00e9",
+        "Visited each of four rooms and revisited cached rooms",
+        "Clicked physical telescope to open future plans",
+        "Escape returned to room then hallway",
+        "Browser Back returned from caf\u00e9 memories to caf\u00e9",
+        "Opened map, paused Living scenery, selected train"
+      ]
+    },
+    {
+      "id": "activities",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Room activities preserve existing content flows",
+      "observed": "Caf\u00e9 memory paging changed 1 to 2; train quest opened; cabin soundtrack advanced to 6.28 seconds with readyState 4 and explicit pause worked; telescope opened plans. Earlier editor/data verification is historical; unchanged editor save was not repeated for this iteration.",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "artifacts": [
+        {
+          "path": "cafe.jpg",
+          "sha256": "86afd8158a85e718f6abcab2d8d822038b1c882007631f75b8a831d6d6e08e55",
+          "kind": "image"
+        },
+        {
+          "path": "train.jpg",
+          "sha256": "caee6c442bd91fbac1ae9aba1ceff2c631e85cf8b9159b93e7f96251271ccbda",
+          "kind": "image"
+        },
+        {
+          "path": "cabin.jpg",
+          "sha256": "69a2e28e0617f3684b01c61f640f3eee9da5bfb903567e16e0f4611c6219d1ab",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Paged caf\u00e9 memories",
+        "Opened train quiz",
+        "Played and paused cabin music",
+        "Opened observatory future plans"
+      ]
+    },
+    {
+      "id": "phone",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Phone entrance, observatory and house map",
+      "observed": "Actual CSS viewport 389\u00d7843: no horizontal document overflow; header controls at least 44px high and dock 59px high. All map destinations fit. Narrow view uses contextual activity buttons. Native captures include browser scaling margins; viewport override reset afterward.",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 389,
+        "height": 843
+      },
+      "artifacts": [
+        {
+          "path": "mobile-entrance.jpg",
+          "sha256": "6596a772e16dd30fe1ac41d418d80c4ed4646eda4f0a8b75bc5ad9dd0e139878",
+          "kind": "image"
+        },
+        {
+          "path": "mobile-observatory.jpg",
+          "sha256": "2cec6eedfa6379cf2e16b513340356fb4a3da02e2d399a2ce1c9fe55bb8c40c0",
+          "kind": "image"
+        },
+        {
+          "path": "mobile-map.jpg",
+          "sha256": "a37df59e8d7766727fe7525dae954bd51ac0e02c0920540c51b182ce672f85f3",
+          "kind": "image"
+        }
+      ],
+      "steps": [
+        "Inspected phone observatory and navigation",
+        "Opened map with all four rooms and garden",
+        "Selected garden and inspected phone entrance"
+      ]
+    },
+    {
+      "id": "target-fidelity",
+      "kind": "visual",
+      "status": "blocked",
+      "state": "Concept versus actual authored house",
+      "observed": "Concept is more detailed than the authored geometry. Exact photographic/material/pixel fidelity is not established.",
+      "environment": {
+        "kind": "browser",
+        "name": "Codex in-app browser",
+        "width": 935,
+        "height": 759
+      },
+      "artifacts": [
+        {
+          "path": "entrance.jpg",
+          "sha256": "f1492c41d96ab7939046ad3599fb87953268e83beb8bb4fadf6232340e820d6f",
+          "kind": "image"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "TRIPO_API_KEY missing in inherited and login environments; no Tripo job or generated GLB. Pending prompts in docs/design/house-assets.json.",
+    "Exact concept fidelity and user visual approval are not established.",
+    "Physical phone GPU/FPS, reduced-motion runtime emulation and forced WebGL failure not tested.",
+    "Native file upload/download/import roundtrip remains unverified; schema roundtrip and invalid-data rejection are unit-tested."
+  ],
+  "validation": {
+    "build": "npm run build passed; lazy HouseScene 612.85 kB minified / 159.05 kB gzip; Vite >500 kB chunk warning remains.",
+    "tests": "npm test: 8 passed, 0 failed."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pending_credentials",
+  "provider": "Tripo OpenAPI v3",
+  "credentialProbe": "TRIPO_API_KEY=MISSING in inherited and login-shell probes",
+  "submittedTasks": [],
+  "downloadedModels": [],
+  "runtimeGeometry": "Authored Three.js geometry; no Tripo assets are claimed",
+  "plannedHeroAssets": [
+    {"name":"cottage-exterior","prompt":"Small inviting timber cottage, one warm central entrance and porch steps, pitched slate roof, two wide windows, small observatory dome on the right wing, sage and walnut palette, stylized browser-game architecture, separate from terrain, no people, no words, centered ground pivot, GLB PBR, mobile-friendly silhouette","model":"v3.1-20260211","plannedFormat":"GLB","plannedPostprocessFaceLimit":20000},
+    {"name":"brass-telescope","prompt":"Vintage brass astronomical telescope on a walnut tripod, clean readable silhouette, static single prop, no lettering or people, warm PBR materials, centered ground pivot, browser-game GLB","model":"v3.1-20260211","plannedFormat":"GLB","plannedPostprocessFaceLimit":12000}
+  ],
+  "integrationGate": "After credentials are configured, submit only authorized jobs, preserve task IDs/checkpoints, inspect downloaded previews and bounds/materials, then replace hero geometry with GLTFLoader while keeping logical interaction proxies and navigation unchanged. No paid task has been submitted."
+}

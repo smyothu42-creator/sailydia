@@ -1,0 +1,33 @@
+{
+  "scope": "Small interactive tabletop lamp opposite the anniversary clock",
+  "checked": [
+    "Physical shade clicked twice: off \u2192 on \u2192 off",
+    "Warm pool of light and illuminated shade visibly appear only when on",
+    "Keyboard Enter toggles room lamp button",
+    "Lamp state retained during walk to book and return",
+    "Reading button mouse click switches off then on, with aria-pressed and data-lamp updating",
+    "Narrow 433\u00d7938 CSS viewport inspected, temporary viewport reset"
+  ],
+  "screenshots": [
+    {
+      "path": "desktop-off.png",
+      "sha256": "55c11d3b7634bb7c90f73f87ba944139495957ad0a0d88a4fd76719e5938b1e3"
+    },
+    {
+      "path": "desktop-on.png",
+      "sha256": "5b693394fba41374f8255fd21c220e566578ecd5967ab9f8a4011fcb598b081c"
+    },
+    {
+      "path": "phone-on.png",
+      "sha256": "c163cb3a71abd250fc4e59fe4c0a5d8876a816f9d942874196fdcd2eb7102415"
+    },
+    {
+      "path": "reading-toggle.png",
+      "sha256": "2842200f5b2b09deb521694d95923cd31cd7ef854b91326547f2f366cf879f10"
+    }
+  ],
+  "limitations": [
+    "Physical touch not exercised",
+    "No new automatic tests needed for this scene prop; existing test suite and production build run"
+  ]
+}
