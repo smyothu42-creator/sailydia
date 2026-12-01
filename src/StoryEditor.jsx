@@ -14,7 +14,7 @@ export function StoryEditor({story,onSave,onClose,initialSection='basics',initia
  function exportBackup(){try{const valid=validateStory(draft),url=URL.createObjectURL(new Blob([JSON.stringify(valid,null,2)],{type:'application/json'}));download.current.href=url;download.current.download='little-by-little-story.json';download.current.click();setTimeout(()=>URL.revokeObjectURL(url),1000);setError('');}catch(cause){setError(cause.message);}}
  function submit(event){event.preventDefault();try{onSave(validateStory(draft));onClose();}catch(cause){setError(cause.message);}}
  const assigned=draft.years.reduce((sum,entry)=>sum+entry.photoIds.length,0);
- return <Dialog title="တို့ရဲ့ ဇာတ်လမ်းကို ဖြည့်မယ်။" subtitle="Edit our story" wide onClose={onClose}>
+ return <Dialog title="မောင်တို့ရဲ့ ဇာတ်လမ်းကို ဖြည့်မယ်။" subtitle="Edit our story" wide onClose={onClose}>
   <form className="story-editor" onSubmit={submit}>
    <p className="editor-note">စာတွေနဲ့ ပုံတွေရဲ့နှစ်ကို ဒီနေရာမှာ ပြင်နိုင်ပါတယ်။ Save နှိပ်ပြီးမှ ပြင်ဆင်ထားတာ သိမ်းပေးပါမယ်။</p>
    <div className="editor-sections" role="group" aria-label="Story editing sections">{sections.map(([id,label])=><button type="button" key={id} aria-pressed={section===id} onClick={()=>setSection(id)}>{label}</button>)}</div>

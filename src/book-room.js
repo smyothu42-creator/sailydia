@@ -332,7 +332,7 @@ export function createBookRoom(scene,onChange,{puzzlePhoto,polaroidPhotos}={}){
   ctx.fillStyle='#38312f';ctx.beginPath();ctx.arc(256,232,6,0,Math.PI*2);ctx.fill();
   ctx.strokeStyle='#00000018';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(64,444);ctx.lineTo(448,444);ctx.stroke();
   ctx.textAlign='center';ctx.fillStyle=melody.ink;ctx.font='600 36px "Myanmar MN","Myanmar Text","Noto Sans Myanmar",serif';ctx.fillText(melody.title,256,455,450);
-  ctx.fillStyle='#6d5c49';ctx.font='22px "Myanmar MN","Myanmar Text","Noto Sans Myanmar",serif';ctx.fillText('တို့ရဲ့ သီချင်း',256,500);
+  ctx.fillStyle='#6d5c49';ctx.font='22px "Myanmar MN","Myanmar Text","Noto Sans Myanmar",serif';ctx.fillText('မောင်တို့ရဲ့ သီချင်း',256,500);
   ctx.strokeStyle=melody.ink;ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(256,540);ctx.bezierCurveTo(256,525,233,519,233,540);ctx.bezierCurveTo(233,557,247,567,256,576);ctx.bezierCurveTo(265,567,279,557,279,540);ctx.bezierCurveTo(279,519,256,525,256,540);ctx.stroke();
   const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;textures.add(texture);return texture;
  }
@@ -427,7 +427,7 @@ export function createBookRoom(scene,onChange,{puzzlePhoto,polaroidPhotos}={}){
  function drawClock(){
   const ctx=clockCanvas.getContext('2d'),label=togetherTimeLabel(togetherTime(clockStart),clockUnit);
   ctx.fillStyle='#e5e8cf';ctx.fillRect(0,0,1000,600);ctx.strokeStyle='#9ba587';ctx.lineWidth=8;ctx.strokeRect(12,12,976,576);
-  ctx.textAlign='center';ctx.fillStyle='#58644c';ctx.font='34px "Myanmar MN","Myanmar Text",serif';ctx.fillText('တို့နှစ်ယောက် အတူရှိခဲ့တာ',500,85);
+  ctx.textAlign='center';ctx.fillStyle='#58644c';ctx.font='34px "Myanmar MN","Myanmar Text",serif';ctx.fillText('မောင်တို့နှစ်ယောက် အတူရှိခဲ့တာ',500,85);
   ctx.font='600 110px "Myanmar MN","Myanmar Text",serif';ctx.fillText(label.main,500,260);
   ctx.font='44px "Myanmar MN","Myanmar Text",serif';ctx.fillText(label.detail,500,355);
   ctx.font='26px "Myanmar MN","Myanmar Text",serif';ctx.fillText(clockStart+' ကတည်းက',500,422);

@@ -9,7 +9,7 @@ export function LetterReader({letters,letterId,onSelect,onClose,returnLabel='စ
  useEffect(()=>{paper.current?.scrollTo(0,0);paper.current?.focus({preventScroll:true});},[letterId]);
  function changeSize(step){const value=SIZES[Math.max(0,Math.min(SIZES.length-1,SIZES.indexOf(size)+step))];setSize(value);try{localStorage.setItem(SIZE_KEY,String(value));}catch{}}
  if(!letter)return null;
- return <Dialog title={letter.title||`${letter.from} ဆီက စာ`} subtitle={dateLabelMm(letter.date)||'တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'} onClose={onClose} wide>
+ return <Dialog title={letter.title||`${letter.from} ဆီက စာ`} subtitle={dateLabelMm(letter.date)||'မောင်တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'} onClose={onClose} wide>
   <div className="letter-reader">
    <article className="letter-reader-paper" ref={paper} tabIndex={-1} style={{'--reader-size':`${size}px`}} aria-label={`${letter.from} ဆီက စာအပြည့်`}>
     

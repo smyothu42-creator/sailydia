@@ -17,7 +17,7 @@ export function PhotoAlbum({collection=allPhotos}){
  function move(delta){choose((selected+delta+photos.length)%photos.length);}
  function close(){setSelected(null);requestAnimationFrame(()=>lastTrigger.current?.focus({preventScroll:true}));}
  return <section className="photo-album" aria-labelledby="photo-album-title">
-  <header className="album-intro"><h3 id="photo-album-title" tabIndex={-1} ref={heading}>တို့ရဲ့ ပုံရိပ်လေးတွေ။</h3><p className="album-help">ပုံကို နှိပ်ပြီး အပြည့်ကြည့်ပါ။</p></header>
+  <header className="album-intro"><h3 id="photo-album-title" tabIndex={-1} ref={heading}>မောင်တို့ရဲ့ ပုံရိပ်လေးတွေ။</h3><p className="album-help">ပုံကို နှိပ်ပြီး အပြည့်ကြည့်ပါ။</p></header>
   <nav className="album-pagination" aria-label="Photo album pages">
    <button type="button" disabled={page===0} aria-label="Previous photo page" onClick={()=>changePage(page-1)}><Icon name="arrow" className="reverse-arrow" size={17}/></button>
    <label className="album-page-choice"><span aria-live="polite">{page*PAGE_SIZE+1}–{Math.min((page+1)*PAGE_SIZE,photos.length)} / {photos.length}</span><select aria-label="Choose photo page" value={page} onChange={event=>changePage(Number(event.target.value))}>{Array.from({length:pages},(_,index)=><option key={index} value={index}>Page {index+1} / {pages}</option>)}</select></label>

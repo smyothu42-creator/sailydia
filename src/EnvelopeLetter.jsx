@@ -56,12 +56,12 @@ export function EnvelopeLetter({letter,onClose}){
     <span className="desk-letter-tap" aria-hidden="true">နှိပ်ပြီး ဖွင့်ပါ</span>
    </button>
    <article className="desk-letter-sheet" tabIndex={reading?0:-1} style={{'--desk-letter-size':`${size}px`}} aria-label="လေးနှစ်ပြည့်နေ့ စာ အပြည့်">
-    <div className="desk-letter-flyleaf" aria-hidden="true"><span>လေးနှစ်ပြည့်နေ့</span><small>တို့နှစ်ယောက်ရဲ့ စာ</small></div>
+    <div className="desk-letter-flyleaf" aria-hidden="true"><span>လေးနှစ်ပြည့်နေ့</span><small>မောင်တို့နှစ်ယောက်ရဲ့ စာ</small></div>
     <div className="desk-letter-page" tabIndex={reading?0:-1}>
      {reading?<div className="desk-letter-content">
       
       <h2 className="desk-letter-title" id="desk-letter-title">{letter.title||`${letter.from} ဆီက စာ`}</h2>
-      <p className="desk-letter-date">{dateLabelMm(letter.date)||'တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'}</p>
+      <p className="desk-letter-date">{dateLabelMm(letter.date)||'မောင်တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'}</p>
       <p className="desk-letter-to">{letter.to} အတွက်၊</p>
       <div className="desk-letter-text preserve-text">{letter.text}</div>
       {letter.review?<p className="desk-letter-review">မူရင်းပုံမှာ စာအချို့ မရှင်းလင်းလို့ ပြန်စစ်ရန် ကျန်ပါသေးတယ်။</p>:null}
@@ -70,7 +70,7 @@ export function EnvelopeLetter({letter,onClose}){
     </div>
     <div className="desk-letter-inside" aria-hidden="true">
      <img className="desk-letter-inside-art" src="/illustrations/sprig-blush-cut.webp" alt="" loading="lazy"/>
-     <p>ဒီစာလေးကို ဖွင့်ဖတ်လိုက်တာ<br/>တို့နှစ်ယောက်ရဲ့ နေ့တွေထဲက တစ်နေ့ပါ။</p>
+     <p>ဒီစာလေးကို ဖွင့်ဖတ်လိုက်တာ<br/>မောင်တို့နှစ်ယောက်ရဲ့ နေ့တွေထဲက တစ်နေ့ပါ။</p>
      <small>{dateLabelMm(letter.date)}</small>
     </div>
     <div className="desk-letter-cover" aria-hidden="true">
@@ -101,7 +101,7 @@ export function DeskLetterCover({letter,onPointerDown,onPointerMove,onPointerUp,
 export function DeskLetterInside({letter}){
  return <div className="desk-letter-inside">
   <img className="desk-letter-inside-art" src="/illustrations/sprig-blush-cut.webp" alt="" loading="lazy"/>
-  <p>ဒီစာလေးကို ဖွင့်ဖတ်လိုက်တာ<br/>တို့နှစ်ယောက်ရဲ့ နေ့တွေထဲက တစ်နေ့ပါ။</p>
+  <p>ဒီစာလေးကို ဖွင့်ဖတ်လိုက်တာ<br/>မောင်တို့နှစ်ယောက်ရဲ့ နေ့တွေထဲက တစ်နေ့ပါ။</p>
   <small>{dateLabelMm(letter.date)}</small>
  </div>;
 }
@@ -111,7 +111,7 @@ export function DeskLetterPage({letter,size=19}){
   <div className="book-page-content desk-letter-content">
    
    <h2 className="desk-letter-title">{letter.title||`${letter.from} ဆီက စာ`}</h2>
-   <p className="desk-letter-date">{dateLabelMm(letter.date)||'တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'}</p>
+   <p className="desk-letter-date">{dateLabelMm(letter.date)||'မောင်တို့နှစ်ယောက်ရဲ့ စာတစ်စောင်'}</p>
    <p className="desk-letter-to">{letter.to} အတွက်၊</p>
    <div className="desk-letter-text preserve-text">{letter.text}</div>
    {letter.review?<p className="desk-letter-review">မူရင်းပုံမှာ စာအချို့ မရှင်းလင်းလို့ ပြန်စစ်ရန် ကျန်ပါသေးတယ်။</p>:null}
