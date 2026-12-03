@@ -15,7 +15,7 @@ export function validateStory(value){
  if(new Set(assigned).size!==assigned.length)throw new Error('ပုံတစ်ပုံကို နှစ်တစ်နှစ်မှာပဲ သတ်မှတ်ပါ။');
  if(!Array.isArray(value.months)||value.months.length!==48||!value.months.every((month,index)=>month.number===index+1&&string(month.messageA,10000)&&string(month.messageB,10000)))throw new Error('Monthversary စာတွေ ပုံစံ မမှန်ပါ။');
  return {version:1,startDate:value.startDate,anniversaryDate:value.anniversaryDate,nameA:value.nameA.trim(),nameB:value.nameB.trim(),coverId:value.coverId,puzzleId:value.puzzleId,anniversaryTitle:value.anniversaryTitle.trim(),anniversaryMessage:value.anniversaryMessage,photoOrderProvisional:value.photoOrderProvisional!==false,anniversaryDraft:value.anniversaryDraft!==false,
-  years:value.years.map(({number,title,note,photoIds})=>({number,title:number===4&&title.trim()==='လေးနှစ်ပြည့်ဆီ ရောက်တဲ့ နှစ်'?'နှစ်နှစ်ပြည့်တဲ့နှစ်':title.trim(),note,photoIds:[...photoIds]})),months:value.months.map(({number,messageA,messageB,reviewA,reviewB})=>({number,messageA,messageB,reviewA:reviewA===true,reviewB:reviewB===true}))};
+  years:value.years.map(({number,title,note,photoIds})=>({number,title:number===4&&(title.trim()==='လေးနှစ်ပြည့်ဆီ ရောက်တဲ့ နှစ်'||title.trim().startsWith('သုံးနှစ်'))?'နှစ်နှစ်ပြည့်တဲ့နှစ်':title.trim(),note,photoIds:[...photoIds]})),months:value.months.map(({number,messageA,messageB,reviewA,reviewB})=>({number,messageA,messageB,reviewA:reviewA===true,reviewB:reviewB===true}))};
 }
 export function loadStory(){
  try{const raw=localStorage.getItem(STORY_KEY);if(raw)return {story:validateStory(JSON.parse(raw)),notice:''};}catch{return {story:createStory(),notice:'သိမ်းထားတဲ့ Story ကို ဖတ်မရပါ။ Backup ရှိရင် ပြန်ထည့်ပါ။'};}
